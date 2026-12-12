@@ -1,0 +1,128 @@
+{
+ "scale": 3,
+ "hd_z": 2.5,
+ "frames": 16,
+ "heading": "k=0 east, clockwise, 22.5 deg step",
+ "note": "civil road services, no looks; soft baked shadow like units_hd. Props: 1 frame; noise_wall tiles seamlessly along x; crack/pothole/patch are semi-transparent asphalt decals.",
+ "vehicles": {
+  "repair_truck": {
+   "file": "repair_truck.png",
+   "w": 33,
+   "h": 33,
+   "ax": 16,
+   "ay": 16,
+   "frames": 16
+  },
+  "asphalt_paver": {
+   "file": "asphalt_paver.png",
+   "w": 33,
+   "h": 33,
+   "ax": 16,
+   "ay": 16,
+   "frames": 16
+  },
+  "road_roller": {
+   "file": "road_roller.png",
+   "w": 27,
+   "h": 27,
+   "ax": 13,
+   "ay": 13,
+   "frames": 16
+  },
+  "dump_truck": {
+   "file": "dump_truck.png",
+   "w": 33,
+   "h": 33,
+   "ax": 16,
+   "ay": 16,
+   "frames": 16
+  },
+  "snowplow": {
+   "file": "snowplow.png",
+   "w": 33,
+   "h": 33,
+   "ax": 16,
+   "ay": 16,
+   "frames": 16
+  },
+  "salt_spreader": {
+   "file": "salt_spreader.png",
+   "w": 33,
+   "h": 33,
+   "ax": 16,
+   "ay": 16,
+   "frames": 16
+  },
+  "utility_van": {
+   "file": "utility_van.png",
+   "w": 27,
+   "h": 27,
+   "ax": 13,
+   "ay": 13,
+   "frames": 16
+  }
+ },
+ "props": {
+  "cones": {
+   "file": "cones.png",
+   "w": 36,
+   "h": 10
+  },
+  "barrier": {
+   "file": "barrier.png",
+   "w": 22,
+   "h": 9
+  },
+  "sign_works": {
+   "file": "sign_works.png",
+   "w": 14,
+   "h": 16
+  },
+  "noise_wall": {
+   "file": "noise_wall.png",
+   "w": 32,
+   "h": 9,
+   "tile_x": true
+  },
+  "crack_1": {
+   "file": "crack_1.png",
+   "w": 26,
+   "h": 26
+  },
+  "pothole_1": {
+   "file": "pothole_1.png",
+   "w": 16,
+   "h": 16
+  },
+  "crack_2": {
+   "file": "crack_2.png",
+   "w": 26,
+   "h": 26
+  },
+  "pothole_2": {
+   "file": "pothole_2.png",
+   "w": 16,
+   "h": 16
+  },
+  "crack_3": {
+   "file": "crack_3.png",
+   "w": 26,
+   "h": 26
+  },
+  "pothole_3": {
+   "file": "pothole_3.png",
+   "w": 16,
+   "h": 16
+  },
+  "patch_1": {
+   "file": "patch_1.png",
+   "w": 20,
+   "h": 14
+  },
+  "patch_2": {
+   "file": "patch_2.png",
+   "w": 16,
+   "h": 16
+  }
+ }
+}

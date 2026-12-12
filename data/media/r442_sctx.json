@@ -1,0 +1,2508 @@
+[
+ {
+  "type": "post",
+  "id": "r442_ml_multi_f",
+  "ch": "front",
+  "on": "missile_launch",
+  "match": {
+   "sctx": "multi"
+  },
+  "prio": 86,
+  "cool": 120,
+  "text": [
+   "Пуски сразу в несколько сторон: ракеты и БПЛА страны {A} летят на страны {T}. Воздушная тревога объявлена во всех странах-целях.",
+   "Залп по нескольким странам: сторона {A} бьёт по странам {T} одновременно. ПВО всех сторон-целей подняты по тревоге."
+  ],
+  "img": "missile_launch",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "missile_launch"
+ },
+ {
+  "type": "post",
+  "id": "r442_ml_multi_v",
+  "ch": "vestnik",
+  "on": "missile_launch",
+  "match": {
+   "sctx": "multi"
+  },
+  "prio": 84,
+  "cool": 180,
+  "text": [
+   "Срочно: страна {A} нанесла удары сразу по нескольким государствам — {T}. Во всех странах-целях объявлена воздушная тревога.",
+   "Одновременная атака: пуски страны {A} зафиксированы по направлению к странам {T}."
+  ],
+  "img": "air_alert_siren",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "missile_launch"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_all_v",
+  "ch": "vestnik",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi",
+   "sres": "all"
+  },
+  "prio": 86,
+  "cool": 180,
+  "text": [
+   "Удары страны {A} сразу по нескольким странам — {T} — не достигли целей: ПВО сбили всё — {shot_n} из {total_n}.",
+   "Массированная атака страны {A} на страны {T} отражена полностью: ни одна ракета не долетела."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_part_v",
+  "ch": "vestnik",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi",
+   "sres": "part"
+  },
+  "prio": 84,
+  "cool": 180,
+  "text": [
+   "Итоги атаки страны {A} на страны {T}: перехвачено {shot_n} из {total_n}, есть попадания.",
+   "Удары сразу по нескольким странам: {A} била по странам {T}. ПВО сбили {shot_n} целей из {total_n}, остальные долетели."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_xy_v",
+  "ch": "vestnik",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi",
+   "sres": "part"
+  },
+  "prio": 86,
+  "cool": 240,
+  "text": [
+   "Атака страны {A} на страны {T}: ПВО страны {X} сбила всё, что летело к ней, а у страны {Y} — прилёты.",
+   "Разный итог одного залпа: страна {X} отразила удар страны {A} полностью, страна {Y} не смогла сбить ничего."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_none_v",
+  "ch": "vestnik",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi",
+   "sres": "none"
+  },
+  "prio": 86,
+  "cool": 180,
+  "text": [
+   "Удары страны {A} по странам {T} прошли без перехватов: прилётов — {hits_n}."
+  ],
+  "img": "city_shelled",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_f",
+  "ch": "front",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi"
+  },
+  "prio": 82,
+  "cool": 120,
+  "text": [
+   "Сводка по залпу стороны {A}: целей — {T}. Сбито {shot_n} из {total_n}, прилётов {hits_n}.",
+   "Сторона {A} била по нескольким соседям сразу. Счёт по ПВО: {shot_n} сбито, {hits_n} долетело."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_f_all",
+  "ch": "front",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi",
+   "sres": "all"
+  },
+  "prio": 84,
+  "cool": 180,
+  "text": [
+   "Чистая работа ПВО: залп стороны {A} по странам {T} сбит целиком. Расчёты всех сторон-целей отработали на отлично."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_friend_v",
+  "ch": "vestnik",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi"
+  },
+  "st": [
+   [
+    "F",
+    "B",
+    "warm"
+   ],
+   [
+    "F",
+    "A",
+    "cold"
+   ]
+  ],
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Страна {F} осуждает удары страны {A} по своему союзнику {B} и другим странам: «Удар по нашему другу — удар по нам»."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sm_b",
+  "ch": "birzha",
+  "on": "strike_multi",
+  "match": {
+   "sctx": "multi"
+  },
+  "prio": 64,
+  "cool": 300,
+  "text": [
+   "Удары сразу по нескольким странам ({T}) бьют по страховке грузов: перевозчики поднимают тарифы во всём регионе."
+  ],
+  "img": "market_prices",
+  "react": {
+   "like": 0.1,
+   "lol": 0.03,
+   "wow": 0.45,
+   "sad": 0.27,
+   "angry": 0.15
+  },
+  "comments": "strike_multi"
+ },
+ {
+  "type": "post",
+  "id": "r442_sw_v",
+  "ch": "vestnik",
+  "on": "strike_world",
+  "prio": 92,
+  "cool": 600,
+  "text": [
+   "Удары по всему миру. За считанные минуты страна {A} атаковала большинство государств планеты — среди целей {T}.",
+   "Страна {A} ведёт удары почти по всем странам сразу. Перехвачено {shot_n} из {total_n}."
+  ],
+  "img": "missile_launch",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_world"
+ },
+ {
+  "type": "post",
+  "id": "r442_sw_f",
+  "ch": "front",
+  "on": "strike_world",
+  "prio": 88,
+  "cool": 600,
+  "text": [
+   "Такого ещё не было: сторона {A} бьёт по всем направлениям сразу. Сирены воют почти в каждой столице мира."
+  ],
+  "img": "missile_launch",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_world"
+ },
+ {
+  "type": "post",
+  "id": "r442_sw_friend",
+  "ch": "vestnik",
+  "on": "strike_world",
+  "st": [
+   [
+    "F",
+    "B",
+    "warm"
+   ],
+   [
+    "F",
+    "A",
+    "cold"
+   ]
+  ],
+  "prio": 82,
+  "cool": 600,
+  "text": [
+   "Страна {F} требует немедленно прекратить удары по её союзнику {B} и по всему миру."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "strike_world"
+ },
+ {
+  "type": "post",
+  "id": "r442_sw_b",
+  "ch": "birzha",
+  "on": "strike_world",
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Рынки в панике: удары страны {A} по всему миру обвалили индексы, страховка грузов подорожала втрое."
+  ],
+  "img": "stock_crash",
+  "react": {
+   "like": 0.1,
+   "lol": 0.03,
+   "wow": 0.45,
+   "sad": 0.27,
+   "angry": 0.15
+  },
+  "comments": "strike_world"
+ },
+ {
+  "type": "post",
+  "id": "r442_sw_stA",
+  "ch": "state",
+  "on": "strike_world",
+  "of": "A",
+  "prio": 84,
+  "cool": 600,
+  "text": [
+   "Наши ракетные силы показали миру, на что способна страна {A}. Ни один противник не может чувствовать себя в безопасности."
+  ],
+  "img": "military_parade",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "strike_world"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_all_v",
+  "ch": "vestnik",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "all",
+   "ally_on": 0
+  },
+  "prio": 82,
+  "cool": 180,
+  "text": [
+   "Ни одна ракета не долетела: ПВО страны {B} сбила всё, что запустила страна {A}: {shot_n} из {total_n}.",
+   "Атака страны {A} на страну {B} отражена полностью: сбито {shot_n} из {total_n}."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_all_f",
+  "ch": "front",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "all",
+   "ally_on": 0
+  },
+  "prio": 82,
+  "cool": 180,
+  "text": [
+   "Небо закрыто. Расчёты ПВО стороны {B} отработали весь залп стороны {A}: {shot_n} из {total_n}. Ни одного прилёта."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_all_stB",
+  "ch": "state",
+  "on": "intercept_report",
+  "of": "B",
+  "match": {
+   "sctx": "all",
+   "ally_on": 0
+  },
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Наша ПВО — лучшая в мире! Все цели агрессора уничтожены в воздухе — {shot_n} из {total_n}."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_part_v",
+  "ch": "vestnik",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "part",
+   "ally_on": 0
+  },
+  "prio": 78,
+  "cool": 180,
+  "text": [
+   "Итоги удара страны {A} по стране {B}: перехвачено {shot_n} из {total_n}, остальные долетели."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_part_f",
+  "ch": "front",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "part",
+   "ally_on": 0
+  },
+  "prio": 76,
+  "cool": 180,
+  "text": [
+   "Частично отбились: сторона {B} сбила {shot_n} из {total_n}, но прилёты есть."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_none_v",
+  "ch": "vestnik",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "none"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "ПВО страны {B} не сбила ни одной цели: всё, что запустила страна {A}, долетело. Прилётов — {hits_n}."
+  ],
+  "img": "city_shelled",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_none_f",
+  "ch": "front",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "none"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Ноль перехватов. Сторона {B} осталась без прикрытия — залп стороны {A} долетел целиком."
+  ],
+  "img": "city_shelled",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_ally_v",
+  "ch": "vestnik",
+  "on": "intercept_report",
+  "match": {
+   "sctx": [
+    "all",
+    "part"
+   ],
+   "ally_on": 1
+  },
+  "st": [
+   [
+    "X",
+    "B",
+    "warm"
+   ]
+  ],
+  "prio": 82,
+  "cool": 300,
+  "text": [
+   "Союзник помог: часть ракет страны {A}, летевших на страну {B}, сбила ПВО страны {X}."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_ally_f",
+  "ch": "front",
+  "on": "intercept_report",
+  "match": {
+   "sctx": [
+    "all",
+    "part"
+   ],
+   "ally_on": 1
+  },
+  "st": [
+   [
+    "X",
+    "B",
+    "warm"
+   ]
+  ],
+  "prio": 82,
+  "cool": 300,
+  "text": [
+   "Небо прикрыл союзник: расчёты ПВО стороны {X} сбили часть залпа стороны {A} над территорией стороны {B}. Итог: {shot_n} из {total_n}."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_ally_stB",
+  "ch": "state",
+  "on": "intercept_report",
+  "of": "B",
+  "match": {
+   "sctx": [
+    "all",
+    "part"
+   ],
+   "ally_on": 1
+  },
+  "st": [
+   [
+    "X",
+    "B",
+    "warm"
+   ]
+  ],
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Спасибо союзнику! ПВО страны {X} плечом к плечу с нашими расчётами отражала удар агрессора: сбито {shot_n} из {total_n}."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_friend_stB",
+  "ch": "state",
+  "on": "intercept_report",
+  "of": "B",
+  "match": {
+   "sctx": [
+    "part",
+    "none",
+    "series"
+   ]
+  },
+  "st": [
+   [
+    "F",
+    "B",
+    "warm"
+   ],
+   [
+    "F",
+    "A",
+    "cold"
+   ]
+  ],
+  "prio": 70,
+  "cool": 300,
+  "text": [
+   "Мы не одни: страна {F} осудила удары страны {A} по нашей земле и заявила, что стоит на нашей стороне."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_series_v",
+  "ch": "vestnik",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "series"
+  },
+  "prio": 84,
+  "cool": 300,
+  "text": [
+   "Уже {ss_n}-я волна ударов страны {A} по стране {B} за короткое время. Атаки идут одна за другой.",
+   "Эскалация: страна {A} бьёт по стране {B} волна за волной — это {ss_n}-я за последние минуты."
+  ],
+  "img": "missile_launch",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_series_f",
+  "ch": "front",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "series"
+  },
+  "prio": 82,
+  "cool": 300,
+  "text": [
+   "Волна номер {ss_n}. Сторона {A} не даёт стороне {B} передышки: расчёты ПВО работают без смены."
+  ],
+  "img": "air_defense_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_friend_v",
+  "ch": "vestnik",
+  "on": "intercept_report",
+  "match": {
+   "sctx": [
+    "part",
+    "none",
+    "series"
+   ]
+  },
+  "st": [
+   [
+    "F",
+    "B",
+    "warm"
+   ],
+   [
+    "F",
+    "A",
+    "cold"
+   ]
+  ],
+  "prio": 72,
+  "cool": 300,
+  "text": [
+   "Страна {F} осудила удары страны {A} по своему другу {B}: «Мы на стороне тех, кого бомбят»."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_ir_ab_all",
+  "ch": "absurd",
+  "on": "intercept_report",
+  "match": {
+   "sctx": "all"
+  },
+  "prio": 30,
+  "cool": 1800,
+  "text": [
+   "ПВО страны {B} сбила все цели. Генерал ПВО попросил прислать ещё — расчёты только вошли во вкус."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "intercept_report"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_native_v",
+  "ch": "vestnik",
+  "on": "city_captured",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 84,
+  "cool": 240,
+  "text": [
+   "Город {city} снова под флагом страны {A}: исконная земля возвращена после {occ_n} мин под контролем страны {B}.",
+   "Возвращение: страна {A} вернула себе город {city} — тот, что был её с самого начала."
+  ],
+  "img": "capital_day",
+  "react": {
+   "like": 0.5,
+   "lol": 0.02,
+   "wow": 0.3,
+   "sad": 0.08,
+   "angry": 0.1
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_native_f",
+  "ch": "front",
+  "on": "city_captured",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 84,
+  "cool": 240,
+  "text": [
+   "Вернулись домой! Над городом {city} снова флаг стороны {A}. Ребята плачут и не стесняются.",
+   "Город {city} снова наш — то есть стороны {A}. Его держали чужие {occ_n} мин, а теперь всё."
+  ],
+  "img": "tanks_city_square",
+  "react": {
+   "like": 0.5,
+   "lol": 0.02,
+   "wow": 0.3,
+   "sad": 0.08,
+   "angry": 0.1
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_native_stA",
+  "ch": "state",
+  "on": "city_captured",
+  "of": "A",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 86,
+  "cool": 240,
+  "text": [
+   "Исконная земля вернулась! Город {city} снова под флагом страны {A}. Слава защитникам!"
+  ],
+  "img": "celebration_fireworks",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_native_ab",
+  "ch": "absurd",
+  "on": "city_captured",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 30,
+  "cool": 1800,
+  "text": [
+   "Город {city} вернулся к стране {A}. Табличку «Добро пожаловать» решили не менять: её так и не успели перевесить."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_home_v",
+  "ch": "vestnik",
+  "on": "city_captured",
+  "match": {
+   "tctx": "back_home"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} вернулся к стране {A} — к тому, кто владел им до прихода страны {B}."
+  ],
+  "img": "capital_day",
+  "react": {
+   "like": 0.5,
+   "lol": 0.02,
+   "wow": 0.3,
+   "sad": 0.08,
+   "angry": 0.1
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_home_f",
+  "ch": "front",
+  "on": "city_captured",
+  "match": {
+   "tctx": "back_home"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} отбит: сторона {B} отошла, сторона {A} снова на своих улицах."
+  ],
+  "img": "tanks_city_square",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_hands_v",
+  "ch": "vestnik",
+  "on": "city_captured",
+  "match": {
+   "tctx": "hands"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} снова сменил хозяина — теперь это страна {A}. За партию он переходил из рук в руки уже {hands_n} раз."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_hands_f",
+  "ch": "front",
+  "on": "city_captured",
+  "match": {
+   "tctx": "hands"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} — как мяч в футболе: {hands_n} раз из рук в руки. Сейчас он у стороны {A}."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_hands_ab",
+  "ch": "absurd",
+  "on": "city_captured",
+  "match": {
+   "tctx": "hands"
+  },
+  "prio": 30,
+  "cool": 1800,
+  "text": [
+   "В городе {city} сменилась власть в {hands_n}-й раз. Жители уже не снимают флаги — просто переворачивают табличку."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_native_v",
+  "ch": "vestnik",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 84,
+  "cool": 240,
+  "text": [
+   "Город {city} снова под флагом страны {A}: исконная земля возвращена после {occ_n} мин под контролем страны {B}.",
+   "Возвращение: страна {A} вернула себе город {city} — тот, что был её с самого начала."
+  ],
+  "img": "capital_day",
+  "react": {
+   "like": 0.5,
+   "lol": 0.02,
+   "wow": 0.3,
+   "sad": 0.08,
+   "angry": 0.1
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_native_f",
+  "ch": "front",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 84,
+  "cool": 240,
+  "text": [
+   "Вернулись домой! Над городом {city} снова флаг стороны {A}. Ребята плачут и не стесняются.",
+   "Город {city} снова наш — то есть стороны {A}. Его держали чужие {occ_n} мин, а теперь всё."
+  ],
+  "img": "tanks_city_square",
+  "react": {
+   "like": 0.5,
+   "lol": 0.02,
+   "wow": 0.3,
+   "sad": 0.08,
+   "angry": 0.1
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_native_stA",
+  "ch": "state",
+  "on": "city_liberated",
+  "of": "A",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 86,
+  "cool": 240,
+  "text": [
+   "Исконная земля вернулась! Город {city} снова под флагом страны {A}. Слава защитникам!"
+  ],
+  "img": "celebration_fireworks",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_native_ab",
+  "ch": "absurd",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "native"
+  },
+  "prio": 30,
+  "cool": 1800,
+  "text": [
+   "Город {city} вернулся к стране {A}. Табличку «Добро пожаловать» решили не менять: её так и не успели перевесить."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_home_v",
+  "ch": "vestnik",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "back_home"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} вернулся к стране {A} — к тому, кто владел им до прихода страны {B}."
+  ],
+  "img": "capital_day",
+  "react": {
+   "like": 0.5,
+   "lol": 0.02,
+   "wow": 0.3,
+   "sad": 0.08,
+   "angry": 0.1
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_home_f",
+  "ch": "front",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "back_home"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} отбит: сторона {B} отошла, сторона {A} снова на своих улицах."
+  ],
+  "img": "tanks_city_square",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_hands_v",
+  "ch": "vestnik",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "hands"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} снова сменил хозяина — теперь это страна {A}. За партию он переходил из рук в руки уже {hands_n} раз."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_hands_f",
+  "ch": "front",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "hands"
+  },
+  "prio": 80,
+  "cool": 240,
+  "text": [
+   "Город {city} — как мяч в футболе: {hands_n} раз из рук в руки. Сейчас он у стороны {A}."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cl_hands_ab",
+  "ch": "absurd",
+  "on": "city_liberated",
+  "match": {
+   "tctx": "hands"
+  },
+  "prio": 30,
+  "cool": 1800,
+  "text": [
+   "В городе {city} сменилась власть в {hands_n}-й раз. Жители уже не снимают флаги — просто переворачивают табличку."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "city_liberated"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_cap_v",
+  "ch": "vestnik",
+  "on": "city_captured",
+  "match": {
+   "tctx": "capital"
+  },
+  "prio": 92,
+  "cool": 300,
+  "text": [
+   "Пала столица. Город {city}, столица страны {B}, перешёл под контроль страны {A}.",
+   "Удар в сердце страны {B}: её столица {city} взята войсками страны {A}."
+  ],
+  "img": "tanks_city_square",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_cap_f",
+  "ch": "front",
+  "on": "city_captured",
+  "match": {
+   "tctx": "capital"
+  },
+  "prio": 90,
+  "cool": 300,
+  "text": [
+   "Флаг стороны {A} над столицей стороны {B}. Город {city} взят."
+  ],
+  "img": "tanks_city_square",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_cap_stB",
+  "ch": "state",
+  "on": "city_captured",
+  "of": "B",
+  "match": {
+   "tctx": "capital"
+  },
+  "prio": 90,
+  "cool": 300,
+  "text": [
+   "Столица временно оставлена. Правительство страны {B} продолжает работу. Мы вернём город {city}!"
+  ],
+  "img": "capital_night",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_cc_cap_stA",
+  "ch": "state",
+  "on": "city_captured",
+  "of": "A",
+  "match": {
+   "tctx": "capital"
+  },
+  "prio": 88,
+  "cool": 300,
+  "text": [
+   "Историческая победа! Столица противника — город {city} — под флагом страны {A}."
+  ],
+  "img": "celebration_fireworks",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "city_captured"
+ },
+ {
+  "type": "post",
+  "id": "r442_an_city_v",
+  "ch": "vestnik",
+  "on": "anniversary",
+  "match": {
+   "tctx": "city_year"
+  },
+  "prio": 70,
+  "cool": 600,
+  "text": [
+   "Год назад пал город {city}. Он всё ещё под контролем страны {B}; страна {A} не признаёт его потерю.",
+   "Памятная дата: ровно год, как город {city} перешёл от страны {A} к стране {B}."
+  ],
+  "img": "parliament",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "anniversary"
+ },
+ {
+  "type": "post",
+  "id": "r442_an_city_stA",
+  "ch": "state",
+  "on": "anniversary",
+  "of": "A",
+  "match": {
+   "tctx": "city_year"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Год назад враг захватил наш город {city}. Мы помним. Мы вернёмся."
+  ],
+  "img": "capital_night",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "anniversary"
+ },
+ {
+  "type": "post",
+  "id": "r442_an_war_v",
+  "ch": "vestnik",
+  "on": "anniversary",
+  "match": {
+   "tctx": "war_years"
+  },
+  "prio": 72,
+  "cool": 600,
+  "text": [
+   "{n_years} войне: страны {A} и {B} воюют уже так долго. Конца пока не видно.",
+   "Скорбная годовщина: война между странами {A} и {B} идёт уже {n_years}."
+  ],
+  "img": "front_trenches",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "anniversary"
+ },
+ {
+  "type": "post",
+  "id": "r442_an_war_f",
+  "ch": "front",
+  "on": "anniversary",
+  "match": {
+   "tctx": "war_years"
+  },
+  "prio": 70,
+  "cool": 600,
+  "text": [
+   "Уже {n_years} на этом фронте. Окопы стали домом, а позывные — именами."
+  ],
+  "img": "front_trenches",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "anniversary"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_b1_v",
+  "ch": "vestnik",
+  "on": "city_battle",
+  "match": {
+   "bctx": "b1"
+  },
+  "prio": 74,
+  "cool": 300,
+  "text": [
+   "Битва за город {city} идёт уже {bt_n} мин. Страна {A} штурмует, страна {B} держится."
+  ],
+  "img": "artillery_line",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_b1_f",
+  "ch": "front",
+  "on": "city_battle",
+  "match": {
+   "bctx": "b1"
+  },
+  "prio": 76,
+  "cool": 300,
+  "text": [
+   "Под городом {city} жарко уже {bt_n} мин. Сторона {A} давит, сторона {B} не отходит."
+  ],
+  "img": "artillery_line",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_b2_v",
+  "ch": "vestnik",
+  "on": "city_battle",
+  "match": {
+   "bctx": "b2"
+  },
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Затяжные бои: битва за город {city} продолжается {bt_n} мин. Город превращается в руины, техника обеих сторон горит у его окраин."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_b2_f",
+  "ch": "front",
+  "on": "city_battle",
+  "match": {
+   "bctx": "b2"
+  },
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Мясорубка у города {city}: {bt_n} мин без передышки. Подбитые машины уже никто не считает."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_b3_v",
+  "ch": "vestnik",
+  "on": "city_battle",
+  "match": {
+   "bctx": "b3"
+  },
+  "prio": 84,
+  "cool": 300,
+  "text": [
+   "Битва за город {city} стала самой долгой в этой войне: {bt_n} мин. От улиц мало что осталось."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_b3_f",
+  "ch": "front",
+  "on": "city_battle",
+  "match": {
+   "bctx": "b3"
+  },
+  "prio": 84,
+  "cool": 300,
+  "text": [
+   "Город {city} держится уже {bt_n} мин. Это уже не штурм, это осада на измор — у стороны {A} кончается техника, у стороны {B} — патроны."
+  ],
+  "img": "ruins_aftermath",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_dark_v",
+  "ch": "vestnik",
+  "on": "city_battle",
+  "match": {
+   "bctx": [
+    "b2",
+    "b3"
+   ],
+   "dark": 1
+  },
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Город {city} без света: битва за него идёт {bt_n} мин, электростанции и подстанции разрушены."
+  ],
+  "img": "capital_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_stB",
+  "ch": "state",
+  "on": "city_battle",
+  "of": "B",
+  "match": {
+   "bctx": [
+    "b2",
+    "b3"
+   ]
+  },
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Город {city} стоит! Защитники держат каждый квартал уже {bt_n} мин."
+  ],
+  "img": "volunteers_aid",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_end_taken_v",
+  "ch": "vestnik",
+  "on": "city_battle",
+  "match": {
+   "bctx": "end_taken"
+  },
+  "prio": 84,
+  "cool": 300,
+  "text": [
+   "Битва за город {city} окончена: после {bt_n} мин боёв город взяла страна {A}."
+  ],
+  "img": "tanks_city_square",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_end_held_v",
+  "ch": "vestnik",
+  "on": "city_battle",
+  "match": {
+   "bctx": "end_held"
+  },
+  "prio": 84,
+  "cool": 300,
+  "text": [
+   "Город {city} выстоял: после {bt_n} мин боёв штурм страны {B} захлебнулся, город остаётся за страной {A}."
+  ],
+  "img": "volunteers_aid",
+  "react": {
+   "like": 0.5,
+   "lol": 0.02,
+   "wow": 0.3,
+   "sad": 0.08,
+   "angry": 0.1
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_cb_end_f",
+  "ch": "front",
+  "on": "city_battle",
+  "match": {
+   "bctx": [
+    "end_taken",
+    "end_held"
+   ]
+  },
+  "prio": 80,
+  "cool": 300,
+  "text": [
+   "Тихо у города {city}. После {bt_n} мин боёв всё решено: город у стороны {A}."
+  ],
+  "img": "front_trenches",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "city_battle"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_better_v",
+  "ch": "vestnik",
+  "on": "occupation",
+  "match": {
+   "octx": "better"
+  },
+  "prio": 66,
+  "cool": 600,
+  "text": [
+   "Как живёт город {city} под контролем страны {A}: свет есть, магазины работают, новые власти раздают паспорта. Жители осторожно говорят, что стало спокойнее."
+  ],
+  "img": "capital_day",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_worse_v",
+  "ch": "vestnik",
+  "on": "occupation",
+  "match": {
+   "octx": "worse"
+  },
+  "prio": 66,
+  "cool": 600,
+  "text": [
+   "Город {city} под контролем страны {A}: перебои со светом, очереди за продуктами, комендантский час. Жители ждут, чем всё кончится."
+  ],
+  "img": "empty_shelves",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_dark_v",
+  "ch": "vestnik",
+  "on": "occupation",
+  "match": {
+   "powered": 0
+  },
+  "prio": 64,
+  "cool": 600,
+  "text": [
+   "В городе {city}, который контролирует страна {A}, нет электричества. Новые власти обещают починить сети «в ближайшее время»."
+  ],
+  "img": "capital_night",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_rename_v",
+  "ch": "vestnik",
+  "on": "occupation",
+  "match": {
+   "renamed": 1
+  },
+  "prio": 64,
+  "cool": 600,
+  "text": [
+   "Новые власти переименовали город {city}. Старые таблички страны {B} сняли за одну ночь."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_reface_v",
+  "ch": "vestnik",
+  "on": "occupation",
+  "match": {
+   "refaced": 1
+  },
+  "prio": 64,
+  "cool": 600,
+  "text": [
+   "Город {city} меняет облик под идеологию страны {A}: {ideo_w} пришёл на улицы вместе с новыми плакатами и памятниками."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stA_liberalism",
+  "ch": "state",
+  "on": "occupation",
+  "of": "A",
+  "match": {
+   "ideo": "liberalism"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "В городе {city} прошли первые свободные собрания: страна {A} открыла рынок и разрешила частную торговлю.",
+   "Город {city} получил открытые выборы в горсовет. Свобода пришла вместе с нами!"
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stA_communism",
+  "ch": "state",
+  "on": "occupation",
+  "of": "A",
+  "match": {
+   "ideo": "communism"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "В городе {city} открылись народные столовые и курсы ликбеза. Заводы переданы трудовым коллективам.",
+   "Город {city} встал на путь труда и равенства: страна {A} вернула людям заводы."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stA_socialism",
+  "ch": "state",
+  "on": "occupation",
+  "of": "A",
+  "match": {
+   "ideo": "socialism"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Город {city} получил бесплатные поликлиники и новый автобусный маршрут. Страна {A} заботится о каждом.",
+   "В городе {city} работают социальные кассы: пенсии выплачены за три месяца вперёд."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stA_nationalism",
+  "ch": "state",
+  "on": "occupation",
+  "of": "A",
+  "match": {
+   "ideo": "nationalism"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Над городом {city} — флаги страны {A}. В школах начались уроки родной истории.",
+   "Город {city} вернулся в семью народа страны {A}. Таблички и вывески обновлены."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stA_conservatism",
+  "ch": "state",
+  "on": "occupation",
+  "of": "A",
+  "match": {
+   "ideo": "conservatism"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "В городе {city} восстановлен порядок: работают суды, храмы и рынки. Традиции страны {A} — основа жизни.",
+   "Город {city} живёт по закону: страна {A} навела порядок на улицах."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stA_militarism",
+  "ch": "state",
+  "on": "occupation",
+  "of": "A",
+  "match": {
+   "ideo": "militarism"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Город {city} под надёжной защитой армии страны {A}. Комендатура следит за порядком круглые сутки.",
+   "В городе {city} открыты пункты записи в армию страны {A}. Очереди — от рассвета."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stA_progressivism",
+  "ch": "state",
+  "on": "occupation",
+  "of": "A",
+  "match": {
+   "ideo": "progressivism"
+  },
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "В городе {city} запущены новые электросети и городской вай-фай. Страна {A} строит город будущего.",
+   "Город {city} получил умные светофоры и новые подстанции. Прогресс пришёл вместе со страной {A}."
+  ],
+  "img": "construction_boom",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_stB",
+  "ch": "state",
+  "on": "occupation",
+  "of": "B",
+  "prio": 76,
+  "cool": 600,
+  "text": [
+   "Город {city} под оккупацией страны {A}. Жители ждут освобождения — и мы придём.",
+   "Нашим людям в городе {city} тяжело: чужие законы, чужие флаги. Мы не оставим своих."
+  ],
+  "img": "capital_night",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_oc_ab",
+  "ch": "absurd",
+  "on": "occupation",
+  "prio": 30,
+  "cool": 1800,
+  "text": [
+   "Новые власти города {city} первым делом поменяли расписание автобусов. Автобусы, правда, ходят по старому — водители не в курсе.",
+   "Город {city} под управлением страны {A}: выпущены новые открытки с видами. Виды пока старые."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "occupation"
+ },
+ {
+  "type": "post",
+  "id": "r442_rf_v_some",
+  "ch": "vestnik",
+  "on": "referendum",
+  "match": {
+   "rctx": "some"
+  },
+  "st": [
+   [
+    "C",
+    "A",
+    "warm"
+   ]
+  ],
+  "prio": 80,
+  "cool": 600,
+  "text": [
+   "В городе {city}, который контролирует страна {A}, прошёл «референдум» о присоединении. Страна {B} и большинство государств его не признают; итоги признали {C}."
+  ],
+  "img": "parliament",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "referendum"
+ },
+ {
+  "type": "post",
+  "id": "r442_rf_v_nobody",
+  "ch": "vestnik",
+  "on": "referendum",
+  "match": {
+   "rctx": "nobody"
+  },
+  "prio": 80,
+  "cool": 600,
+  "text": [
+   "«Референдум» в городе {city}: страна {A} объявила о присоединении города. Ни одна страна итоги не признала, страна {B} называет голосование незаконным."
+  ],
+  "img": "parliament",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "referendum"
+ },
+ {
+  "type": "post",
+  "id": "r442_rf_stA",
+  "ch": "state",
+  "on": "referendum",
+  "of": "A",
+  "prio": 82,
+  "cool": 600,
+  "text": [
+   "Народ сделал выбор! Жители города {city} проголосовали за то, чтобы жить в стране {A}."
+  ],
+  "img": "celebration_fireworks",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "referendum"
+ },
+ {
+  "type": "post",
+  "id": "r442_rf_stB",
+  "ch": "state",
+  "on": "referendum",
+  "of": "B",
+  "prio": 82,
+  "cool": 600,
+  "text": [
+   "Так называемый «референдум» в городе {city} не имеет силы. Город {city} — наша земля, и мы её вернём."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "referendum"
+ },
+ {
+  "type": "post",
+  "id": "r442_rf_stC",
+  "ch": "state",
+  "on": "referendum",
+  "of": "C",
+  "match": {
+   "rctx": "some"
+  },
+  "st": [
+   [
+    "C",
+    "A",
+    "warm"
+   ]
+  ],
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Мы уважаем выбор жителей города {city} и признаём итоги голосования. Страна {A} — наш друг."
+  ],
+  "img": "handshake_flags",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "referendum"
+ },
+ {
+  "type": "post",
+  "id": "r442_rf_ab",
+  "ch": "absurd",
+  "on": "referendum",
+  "prio": 30,
+  "cool": 1800,
+  "text": [
+   "В городе {city} прошёл «референдум». Бюллетени напечатали заранее, а вопрос — уже после.",
+   "Итоги «референдума» в городе {city} объявили до закрытия участков. Организаторы объяснили: чтобы никто не ждал."
+  ],
+  "img": "absurd_round_table",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "referendum"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_p25_v",
+  "ch": "vestnik",
+  "on": "conquest",
+  "match": {
+   "cctx": "p25"
+  },
+  "prio": 80,
+  "cool": 600,
+  "text": [
+   "Четверть мира под флагом страны {A}: она контролирует {pct} % городов мира.",
+   "Страна {A} контролирует уже {pct} % городов мира. Ближайший соперник — {B}."
+  ],
+  "img": "partition_map",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_p50_v",
+  "ch": "vestnik",
+  "on": "conquest",
+  "match": {
+   "cctx": "p50"
+  },
+  "prio": 88,
+  "cool": 600,
+  "text": [
+   "Полмира под флагом страны {A}: она контролирует {pct} % городов мира.",
+   "Страна {A} стала крупнейшей державой мира: под её контролем {pct} % городов. Вторая по величине — {B}."
+  ],
+  "img": "partition_map",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_p75_v",
+  "ch": "vestnik",
+  "on": "conquest",
+  "match": {
+   "cctx": "p75"
+  },
+  "prio": 88,
+  "cool": 600,
+  "text": [
+   "Три четверти мира под флагом страны {A}: она контролирует {pct} % городов мира.",
+   "Страна {A} стала крупнейшей державой мира: под её контролем {pct} % городов. Вторая по величине — {B}."
+  ],
+  "img": "partition_map",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_p50_b",
+  "ch": "birzha",
+  "on": "conquest",
+  "match": {
+   "cctx": [
+    "p50",
+    "p75"
+   ]
+  },
+  "prio": 72,
+  "cool": 600,
+  "text": [
+   "Полмира — один рынок: валюта страны {A} стала главной в торговле, остальные валюты слабеют."
+  ],
+  "img": "market_prices",
+  "react": {
+   "like": 0.1,
+   "lol": 0.03,
+   "wow": 0.45,
+   "sad": 0.27,
+   "angry": 0.15
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_world_v",
+  "ch": "vestnik",
+  "on": "conquest",
+  "match": {
+   "cctx": "world"
+  },
+  "prio": 96,
+  "cool": 1200,
+  "text": [
+   "Весь мир под флагом страны {A}. Последние независимые города сдались. История этой партии написана.",
+   "Конец эпохи: страна {A} контролирует весь мир. Карта окрашена в один цвет."
+  ],
+  "img": "celebration_fireworks",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_world_stA",
+  "ch": "state",
+  "on": "conquest",
+  "of": "A",
+  "match": {
+   "cctx": "world"
+  },
+  "prio": 96,
+  "cool": 1200,
+  "text": [
+   "Весь мир — наш! Страна {A} объединила все земли под одним флагом. Праздник в каждом городе!"
+  ],
+  "img": "celebration_fireworks",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_world_ab",
+  "ch": "absurd",
+  "on": "conquest",
+  "match": {
+   "cctx": "world"
+  },
+  "prio": 32,
+  "cool": 1800,
+  "text": [
+   "Страна {A} завоевала весь мир. МИД страны {A} в растерянности: послов больше некуда отправлять."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.18,
+   "lol": 0.6,
+   "wow": 0.1,
+   "sad": 0.04,
+   "angry": 0.08
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_player_v",
+  "ch": "vestnik",
+  "on": "conquest",
+  "match": {
+   "cctx": [
+    "p50",
+    "p75"
+   ],
+   "pl": 1
+  },
+  "prio": 90,
+  "cool": 600,
+  "text": [
+   "Главная держава мира — страна {P}: под её флагом {pct} % городов. Соседи пересматривают союзы."
+  ],
+  "img": "partition_map",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_stA",
+  "ch": "state",
+  "on": "conquest",
+  "of": "A",
+  "match": {
+   "cctx": [
+    "p25",
+    "p50",
+    "p75"
+   ]
+  },
+  "prio": 82,
+  "cool": 600,
+  "text": [
+   "Страна {A} растёт! Уже {pct} % городов мира живут под нашим флагом."
+  ],
+  "img": "military_parade",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_stC_warm",
+  "ch": "state",
+  "on": "conquest",
+  "of": "C",
+  "match": {
+   "cctx": [
+    "p25",
+    "p50",
+    "p75",
+    "world"
+   ]
+  },
+  "st": [
+   [
+    "C",
+    "A",
+    "warm"
+   ]
+  ],
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Поздравляем нашего союзника — страну {A}! Её успехи — гарантия мира в регионе."
+  ],
+  "img": "handshake_flags",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_stC_neutral",
+  "ch": "state",
+  "on": "conquest",
+  "of": "C",
+  "match": {
+   "cctx": [
+    "p25",
+    "p50",
+    "p75",
+    "world"
+   ]
+  },
+  "st": [
+   [
+    "C",
+    "A",
+    "neutral"
+   ]
+  ],
+  "prio": 72,
+  "cool": 600,
+  "text": [
+   "Мы внимательно следим за ростом страны {A}. Наша граница остаётся неприкосновенной."
+  ],
+  "img": "troops_border",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_stC_hostile",
+  "ch": "state",
+  "on": "conquest",
+  "of": "C",
+  "match": {
+   "cctx": [
+    "p25",
+    "p50",
+    "p75",
+    "world"
+   ]
+  },
+  "st": [
+   [
+    "C",
+    "A",
+    "hostile"
+   ]
+  ],
+  "prio": 76,
+  "cool": 600,
+  "text": [
+   "Аппетиты страны {A} растут. Мы не признаём её захватов и готовимся защищать свои города."
+  ],
+  "img": "troops_border",
+  "react": {
+   "like": 0.55,
+   "lol": 0.02,
+   "wow": 0.15,
+   "sad": 0.08,
+   "angry": 0.2
+  },
+  "comments": "conquest"
+ },
+ {
+  "type": "post",
+  "id": "r442_cq_neut_v",
+  "ch": "vestnik",
+  "on": "conquest",
+  "match": {
+   "cctx": [
+    "p50",
+    "p75"
+   ]
+  },
+  "st": [
+   [
+    "N",
+    "A",
+    "neutral"
+   ]
+  ],
+  "prio": 74,
+  "cool": 600,
+  "text": [
+   "Страна {N}, не участвующая в войнах, призывает державу {A} остановиться: «Половина мира — уже слишком»."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.03,
+   "lol": 0,
+   "wow": 0.4,
+   "sad": 0.3,
+   "angry": 0.27
+  },
+  "comments": "conquest"
+ }
+]

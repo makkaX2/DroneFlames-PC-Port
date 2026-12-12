@@ -1,0 +1,323 @@
+{
+ "scale": 3,
+ "hd_z": 2.5,
+ "frame_w": 51,
+ "frame_h": 45,
+ "ax": 25,
+ "ay": 22,
+ "orientation": "fixed, cab faces east",
+ "raise_frames": 6,
+ "note": "base = raise frame 0 (travel). raise: 0 = travel ... 5 = final elevation (final_elev_deg). open = final elevation with one lid blown off (open_cell_px = hole centre, px in frame). cells_px = launch cell centres in the final frame. missile: nose east, 1 frame. cap.png: 4 frames 8x8 tumbling lid.",
+ "looks": {
+  "east": {
+   "sam": {
+    "analog": "S-400 class",
+    "final_elev_deg": 90,
+    "cells": 4,
+    "base": "east/sam_base.png",
+    "raise": "east/sam_raise.png",
+    "open": "east/sam_open.png",
+    "missile": "east/sam_missile.png",
+    "missile_shadow": "east/sam_missile_shadow.png",
+    "missile_w": 30,
+    "missile_h": 11,
+    "cells_px": [
+     [
+      6.7,
+      17.6
+     ],
+     [
+      6.7,
+      20.9
+     ],
+     [
+      6.7,
+      24.1
+     ],
+     [
+      6.7,
+      27.4
+     ]
+    ],
+    "open_cell_px": [
+     6.7,
+     20.9
+    ]
+   },
+   "abm": {
+    "analog": "S-500 class",
+    "final_elev_deg": 90,
+    "cells": 2,
+    "base": "east/abm_base.png",
+    "raise": "east/abm_raise.png",
+    "open": "east/abm_open.png",
+    "missile": "east/abm_missile.png",
+    "missile_shadow": "east/abm_missile_shadow.png",
+    "missile_w": 34,
+    "missile_h": 13,
+    "cells_px": [
+     [
+      3.8,
+      19.5
+     ],
+     [
+      3.8,
+      25.5
+     ]
+    ],
+    "open_cell_px": [
+     3.8,
+     25.5
+    ]
+   }
+  },
+  "usa": {
+   "sam": {
+    "analog": "Patriot class (fires at fixed ~38 deg)",
+    "final_elev_deg": 38,
+    "cells": 4,
+    "base": "usa/sam_base.png",
+    "raise": "usa/sam_raise.png",
+    "open": "usa/sam_open.png",
+    "missile": "usa/sam_missile.png",
+    "missile_shadow": "usa/sam_missile_shadow.png",
+    "missile_w": 29,
+    "missile_h": 11,
+    "cells_px": [
+     [
+      23.3,
+      19.6
+     ],
+     [
+      23.3,
+      25.4
+     ],
+     [
+      27.5,
+      19.6
+     ],
+     [
+      27.5,
+      25.4
+     ]
+    ],
+    "open_cell_px": [
+     23.3,
+     25.4
+    ]
+   },
+   "abm": {
+    "analog": "THAAD class (fires at ~70 deg)",
+    "final_elev_deg": 70,
+    "cells": 8,
+    "base": "usa/abm_base.png",
+    "raise": "usa/abm_raise.png",
+    "open": "usa/abm_open.png",
+    "missile": "usa/abm_missile.png",
+    "missile_shadow": "usa/abm_missile_shadow.png",
+    "missile_w": 33,
+    "missile_h": 9,
+    "cells_px": [
+     [
+      14.2,
+      18.3
+     ],
+     [
+      14.2,
+      21.1
+     ],
+     [
+      14.2,
+      23.9
+     ],
+     [
+      14.2,
+      26.7
+     ],
+     [
+      17.5,
+      18.3
+     ],
+     [
+      17.5,
+      21.1
+     ],
+     [
+      17.5,
+      23.9
+     ],
+     [
+      17.5,
+      26.7
+     ]
+    ],
+    "open_cell_px": [
+     14.2,
+     21.1
+    ]
+   }
+  },
+  "west": {
+   "sam": {
+    "analog": "SAMP/T class",
+    "final_elev_deg": 90,
+    "cells": 8,
+    "base": "west/sam_base.png",
+    "raise": "west/sam_raise.png",
+    "open": "west/sam_open.png",
+    "missile": "west/sam_missile.png",
+    "missile_shadow": "west/sam_missile_shadow.png",
+    "missile_w": 34,
+    "missile_h": 13,
+    "cells_px": [
+     [
+      6.5,
+      18.5
+     ],
+     [
+      6.5,
+      21.2
+     ],
+     [
+      6.5,
+      23.8
+     ],
+     [
+      6.5,
+      26.5
+     ],
+     [
+      10.0,
+      18.5
+     ],
+     [
+      10.0,
+      21.2
+     ],
+     [
+      10.0,
+      23.8
+     ],
+     [
+      10.0,
+      26.5
+     ]
+    ],
+    "open_cell_px": [
+     6.5,
+     21.2
+    ]
+   },
+   "abm": {
+    "analog": "SAMP/T NG class",
+    "final_elev_deg": 90,
+    "cells": 6,
+    "base": "west/abm_base.png",
+    "raise": "west/abm_raise.png",
+    "open": "west/abm_open.png",
+    "missile": "west/abm_missile.png",
+    "missile_shadow": "west/abm_missile_shadow.png",
+    "missile_w": 36,
+    "missile_h": 13,
+    "cells_px": [
+     [
+      1.5,
+      18.7
+     ],
+     [
+      1.5,
+      22.5
+     ],
+     [
+      1.5,
+      26.3
+     ],
+     [
+      6.4,
+      18.7
+     ],
+     [
+      6.4,
+      22.5
+     ],
+     [
+      6.4,
+      26.3
+     ]
+    ],
+    "open_cell_px": [
+     1.5,
+     22.5
+    ]
+   }
+  },
+  "asia": {
+   "sam": {
+    "analog": "HQ-9 class",
+    "final_elev_deg": 90,
+    "cells": 4,
+    "base": "asia/sam_base.png",
+    "raise": "asia/sam_raise.png",
+    "open": "asia/sam_open.png",
+    "missile": "asia/sam_missile.png",
+    "missile_shadow": "asia/sam_missile_shadow.png",
+    "missile_w": 30,
+    "missile_h": 11,
+    "cells_px": [
+     [
+      6.9,
+      17.8
+     ],
+     [
+      6.9,
+      20.9
+     ],
+     [
+      6.9,
+      24.1
+     ],
+     [
+      6.9,
+      27.2
+     ]
+    ],
+    "open_cell_px": [
+     6.9,
+     20.9
+    ]
+   },
+   "abm": {
+    "analog": "HQ-19 class",
+    "final_elev_deg": 90,
+    "cells": 2,
+    "base": "asia/abm_base.png",
+    "raise": "asia/abm_raise.png",
+    "open": "asia/abm_open.png",
+    "missile": "asia/abm_missile.png",
+    "missile_shadow": "asia/abm_missile_shadow.png",
+    "missile_w": 34,
+    "missile_h": 11,
+    "cells_px": [
+     [
+      5.9,
+      19.7
+     ],
+     [
+      5.9,
+      25.3
+     ]
+    ],
+    "open_cell_px": [
+     5.9,
+     25.3
+    ]
+   }
+  }
+ },
+ "cap": {
+  "file": "cap.png",
+  "frames": 4,
+  "w": 8,
+  "h": 8
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "note": "R418 Zaslon: east = stock atlas_r380 sprites 1:1, usa/west/asia = recolour of the stock (same frames/anchors). Files <look>/<sprite>.png, frames left->right, no gaps. Replaces units_34 zaslon (3/4 launcher) \u2014 draw abm_site + abm_radar overlay; interceptor stays atlas_r380 abm_interceptor.",
+ "sprites": {
+  "abm_site": {
+   "w": 41,
+   "h": 47,
+   "fw": 10,
+   "fd": 8,
+   "ax": 0,
+   "ay": 46,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "radar": [
+    28,
+    20
+   ],
+   "hatch": [
+    10,
+    28
+   ],
+   "note": "strategic missile-defence site 10x8 cells. Draw abm_radar_k (same w/h/ax/ay) on top, k = int(t*2) % 8 (45 deg per frame, ~1 rev / 4 s; faster when tracking). hatch = interceptor silo hatch centre (abm_interceptor launches here, dir 12); radar = turntable centre."
+  },
+  "abm_site_ruin": {
+   "w": 41,
+   "h": 47,
+   "fw": 10,
+   "fd": 8,
+   "ax": 0,
+   "ay": 46,
+   "frames": 1,
+   "fps": 0,
+   "kind": "ruin",
+   "ruin_of": "abm_site",
+   "shadow": "rock_deep"
+  },
+  "abm_radar": {
+   "w": 41,
+   "h": 47,
+   "fw": 10,
+   "fd": 8,
+   "ax": 0,
+   "ay": 46,
+   "frames": 8,
+   "fps": 2,
+   "kind": "overlay",
+   "of": "abm_site",
+   "radar": [
+    28,
+    20
+   ],
+   "states": 8,
+   "note": "antenna overlay, frame k = rotation k*45 deg clockwise; same anchor as abm_site"
+  }
+ }
+}

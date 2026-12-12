@@ -1,0 +1,2807 @@
+{
+ "cell_px": 4,
+ "image": "atlas_styles_k1119r18.png",
+ "size": [
+  512,
+  256
+ ],
+ "anchor": "as atlas_world: draw frame at (cell_x*4-ax, (cell_y+fd)*4-ay), cell = NW cell of the footprint",
+ "palette": "palettes/main_named.json",
+ "gen": "tools/art/gen_styles_k1119r18.py",
+ "clad": "r18c_<style>_<base>_<c1|c2> are cladding alternatives of atlas_style_<style> <base> (field \"of\")",
+ "sprites": {
+  "r18w_cathedral": {
+   "x": 1,
+   "y": 1,
+   "w": 24,
+   "h": 36,
+   "fw": 6,
+   "fd": 7,
+   "ax": 0,
+   "ay": 36,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "landmark"
+  },
+  "r18w_townhall": {
+   "x": 26,
+   "y": 1,
+   "w": 28,
+   "h": 44,
+   "fw": 7,
+   "fd": 5,
+   "ax": 0,
+   "ay": 44,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "landmark"
+  },
+  "r18w_row_2a": {
+   "x": 55,
+   "y": 1,
+   "w": 8,
+   "h": 18,
+   "fw": 2,
+   "fd": 3,
+   "ax": 0,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "row",
+   "note": "closed-row house: exactly fw*4 px wide, the walls of neighbours touch along the street (south) front"
+  },
+  "r18w_row_2b": {
+   "x": 64,
+   "y": 1,
+   "w": 8,
+   "h": 18,
+   "fw": 2,
+   "fd": 3,
+   "ax": 0,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "row",
+   "note": "closed-row house: exactly fw*4 px wide, the walls of neighbours touch along the street (south) front"
+  },
+  "r18w_row_3a": {
+   "x": 73,
+   "y": 1,
+   "w": 12,
+   "h": 18,
+   "fw": 3,
+   "fd": 3,
+   "ax": 0,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "row",
+   "note": "closed-row house: exactly fw*4 px wide, the walls of neighbours touch along the street (south) front"
+  },
+  "r18w_row_3b": {
+   "x": 86,
+   "y": 1,
+   "w": 12,
+   "h": 18,
+   "fw": 3,
+   "fd": 3,
+   "ax": 0,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "row",
+   "note": "closed-row house: exactly fw*4 px wide, the walls of neighbours touch along the street (south) front"
+  },
+  "r18w_row_4a": {
+   "x": 99,
+   "y": 1,
+   "w": 16,
+   "h": 18,
+   "fw": 4,
+   "fd": 3,
+   "ax": 0,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "row",
+   "note": "closed-row house: exactly fw*4 px wide, the walls of neighbours touch along the street (south) front"
+  },
+  "r18w_row_corner": {
+   "x": 116,
+   "y": 1,
+   "w": 12,
+   "h": 18,
+   "fw": 3,
+   "fd": 3,
+   "ax": 0,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "k1119r18": "row"
+  },
+  "r18u_mall": {
+   "x": 129,
+   "y": 1,
+   "w": 48,
+   "h": 38,
+   "fw": 12,
+   "fd": 8,
+   "ax": 0,
+   "ay": 38,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "k1119r18": "landmark"
+  },
+  "r18u_park_a": {
+   "x": 178,
+   "y": 1,
+   "w": 4,
+   "h": 4,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 4,
+   "frames": 1,
+   "fps": 0,
+   "kind": "ground",
+   "height": 0,
+   "style": "usa",
+   "k1119r18": "parking"
+  },
+  "r18u_park_b": {
+   "x": 183,
+   "y": 1,
+   "w": 4,
+   "h": 4,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 4,
+   "frames": 1,
+   "fps": 0,
+   "kind": "ground",
+   "height": 0,
+   "style": "usa",
+   "k1119r18": "parking"
+  },
+  "r18u_park_c": {
+   "x": 188,
+   "y": 1,
+   "w": 4,
+   "h": 4,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 4,
+   "frames": 1,
+   "fps": 0,
+   "kind": "ground",
+   "height": 0,
+   "style": "usa",
+   "k1119r18": "parking"
+  },
+  "r18u_gas": {
+   "x": 193,
+   "y": 1,
+   "w": 16,
+   "h": 18,
+   "fw": 4,
+   "fd": 3,
+   "ax": 0,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "k1119r18": "gas"
+  },
+  "r18u_lot_a": {
+   "x": 210,
+   "y": 1,
+   "w": 16,
+   "h": 22,
+   "fw": 4,
+   "fd": 4,
+   "ax": 0,
+   "ay": 22,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "k1119r18": "suburb",
+   "note": "house + lawn + driveway (to the south edge) + tree, no fence"
+  },
+  "r18u_lot_b": {
+   "x": 227,
+   "y": 1,
+   "w": 16,
+   "h": 22,
+   "fw": 4,
+   "fd": 4,
+   "ax": 0,
+   "ay": 22,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "k1119r18": "suburb",
+   "note": "house + lawn + driveway (to the south edge) + tree, no fence"
+  },
+  "r18u_lot_c": {
+   "x": 244,
+   "y": 1,
+   "w": 16,
+   "h": 22,
+   "fw": 4,
+   "fd": 4,
+   "ax": 0,
+   "ay": 22,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "k1119r18": "suburb",
+   "note": "house + lawn + driveway (to the south edge) + tree, no fence"
+  },
+  "r18u_lot_d": {
+   "x": 261,
+   "y": 1,
+   "w": 16,
+   "h": 22,
+   "fw": 4,
+   "fd": 4,
+   "ax": 0,
+   "ay": 22,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "k1119r18": "suburb",
+   "note": "house + lawn + driveway (to the south edge) + tree, no fence"
+  },
+  "r18a_temple": {
+   "x": 278,
+   "y": 1,
+   "w": 24,
+   "h": 40,
+   "fw": 6,
+   "fd": 6,
+   "ax": 0,
+   "ay": 40,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "k1119r18": "landmark"
+  },
+  "r18a_podium": {
+   "x": 303,
+   "y": 1,
+   "w": 4,
+   "h": 4,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 4,
+   "frames": 1,
+   "fps": 0,
+   "kind": "ground",
+   "height": 0,
+   "style": "asia",
+   "k1119r18": "podium"
+  },
+  "r18a_podium_s": {
+   "x": 308,
+   "y": 1,
+   "w": 4,
+   "h": 7,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 7,
+   "frames": 1,
+   "fps": 0,
+   "kind": "ground",
+   "height": 1,
+   "style": "asia",
+   "k1119r18": "podium",
+   "note": "podium tile of the south row: its face (shop windows) 3 px below the cell"
+  },
+  "r18a_awning_h_a": {
+   "x": 313,
+   "y": 1,
+   "w": 4,
+   "h": 6,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 5,
+   "frames": 1,
+   "fps": 0,
+   "kind": "prop",
+   "style": "asia",
+   "k1119r18": "lane_awning",
+   "road": "h",
+   "note": "over an E-W lane of 1 cell: draw on the lane cell (lifted 1 px, lantern below)"
+  },
+  "r18a_awning_v_a": {
+   "x": 318,
+   "y": 1,
+   "w": 4,
+   "h": 4,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 4,
+   "frames": 1,
+   "fps": 0,
+   "kind": "prop",
+   "style": "asia",
+   "k1119r18": "lane_awning",
+   "road": "v"
+  },
+  "r18a_awning_h_b": {
+   "x": 323,
+   "y": 1,
+   "w": 4,
+   "h": 6,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 5,
+   "frames": 1,
+   "fps": 0,
+   "kind": "prop",
+   "style": "asia",
+   "k1119r18": "lane_awning",
+   "road": "h",
+   "note": "over an E-W lane of 1 cell: draw on the lane cell (lifted 1 px, lantern below)"
+  },
+  "r18a_awning_v_b": {
+   "x": 328,
+   "y": 1,
+   "w": 4,
+   "h": 4,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 4,
+   "frames": 1,
+   "fps": 0,
+   "kind": "prop",
+   "style": "asia",
+   "k1119r18": "lane_awning",
+   "road": "v"
+  },
+  "r18a_awning_h_c": {
+   "x": 333,
+   "y": 1,
+   "w": 4,
+   "h": 6,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 5,
+   "frames": 1,
+   "fps": 0,
+   "kind": "prop",
+   "style": "asia",
+   "k1119r18": "lane_awning",
+   "road": "h",
+   "note": "over an E-W lane of 1 cell: draw on the lane cell (lifted 1 px, lantern below)"
+  },
+  "r18a_awning_v_c": {
+   "x": 338,
+   "y": 1,
+   "w": 4,
+   "h": 4,
+   "fw": 1,
+   "fd": 1,
+   "ax": 0,
+   "ay": 4,
+   "frames": 1,
+   "fps": 0,
+   "kind": "prop",
+   "style": "asia",
+   "k1119r18": "lane_awning",
+   "road": "v"
+  },
+  "r18c_west_house_a_c1": {
+   "x": 343,
+   "y": 1,
+   "w": 11,
+   "h": 16,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_a",
+   "clad": "ochre"
+  },
+  "r18c_west_house_a_c2": {
+   "x": 355,
+   "y": 1,
+   "w": 11,
+   "h": 16,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_a",
+   "clad": "sandstone"
+  },
+  "r18c_west_house_b_c1": {
+   "x": 367,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_b",
+   "clad": "grey"
+  },
+  "r18c_west_house_b_c2": {
+   "x": 380,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_b",
+   "clad": "sandstone"
+  },
+  "r18c_west_house_c_c1": {
+   "x": 393,
+   "y": 1,
+   "w": 11,
+   "h": 16,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_c",
+   "clad": "sandstone"
+  },
+  "r18c_west_house_c_c2": {
+   "x": 405,
+   "y": 1,
+   "w": 11,
+   "h": 16,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_c",
+   "clad": "grey"
+  },
+  "r18c_west_house_d_c1": {
+   "x": 417,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_d",
+   "clad": "grey"
+  },
+  "r18c_west_house_d_c2": {
+   "x": 430,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/house_d",
+   "clad": "sandstone"
+  },
+  "r18c_west_khrushchevka_h_c1": {
+   "x": 443,
+   "y": 1,
+   "w": 28,
+   "h": 18,
+   "fw": 6,
+   "fd": 2,
+   "ax": 2,
+   "ay": 17,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/khrushchevka_h",
+   "clad": "grey"
+  },
+  "r18c_west_khrushchevka_h_c2": {
+   "x": 472,
+   "y": 1,
+   "w": 28,
+   "h": 18,
+   "fw": 6,
+   "fd": 2,
+   "ax": 2,
+   "ay": 17,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/khrushchevka_h",
+   "clad": "sandstone"
+  },
+  "r18c_west_khrushchevka_v_c1": {
+   "x": 1,
+   "y": 46,
+   "w": 13,
+   "h": 32,
+   "fw": 2,
+   "fd": 6,
+   "ax": 2,
+   "ay": 31,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/khrushchevka_v",
+   "clad": "sandstone"
+  },
+  "r18c_west_khrushchevka_v_c2": {
+   "x": 15,
+   "y": 46,
+   "w": 13,
+   "h": 32,
+   "fw": 2,
+   "fd": 6,
+   "ax": 2,
+   "ay": 31,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/khrushchevka_v",
+   "clad": "grey"
+  },
+  "r18c_west_panel9_h_c1": {
+   "x": 29,
+   "y": 46,
+   "w": 37,
+   "h": 25,
+   "fw": 8,
+   "fd": 3,
+   "ax": 2,
+   "ay": 23,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/panel9_h",
+   "clad": "ochre"
+  },
+  "r18c_west_panel9_h_c2": {
+   "x": 67,
+   "y": 46,
+   "w": 37,
+   "h": 25,
+   "fw": 8,
+   "fd": 3,
+   "ax": 2,
+   "ay": 23,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/panel9_h",
+   "clad": "sandstone"
+  },
+  "r18c_west_panel9_v_c1": {
+   "x": 105,
+   "y": 46,
+   "w": 17,
+   "h": 45,
+   "fw": 3,
+   "fd": 8,
+   "ax": 2,
+   "ay": 43,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/panel9_v",
+   "clad": "ochre"
+  },
+  "r18c_west_panel9_v_c2": {
+   "x": 123,
+   "y": 46,
+   "w": 17,
+   "h": 45,
+   "fw": 3,
+   "fd": 8,
+   "ax": 2,
+   "ay": 43,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/panel9_v",
+   "clad": "sandstone"
+  },
+  "r18c_west_tower16_c1": {
+   "x": 141,
+   "y": 46,
+   "w": 18,
+   "h": 43,
+   "fw": 3,
+   "fd": 3,
+   "ax": 1,
+   "ay": 38,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/tower16",
+   "clad": "sandstone"
+  },
+  "r18c_west_tower16_c2": {
+   "x": 160,
+   "y": 46,
+   "w": 18,
+   "h": 43,
+   "fw": 3,
+   "fd": 3,
+   "ax": 1,
+   "ay": 38,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/tower16",
+   "clad": "ochre"
+  },
+  "r18c_west_stalinka_h_c1": {
+   "x": 179,
+   "y": 46,
+   "w": 28,
+   "h": 21,
+   "fw": 6,
+   "fd": 3,
+   "ax": 2,
+   "ay": 20,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/stalinka_h",
+   "clad": "brick"
+  },
+  "r18c_west_stalinka_h_c2": {
+   "x": 208,
+   "y": 46,
+   "w": 28,
+   "h": 21,
+   "fw": 6,
+   "fd": 3,
+   "ax": 2,
+   "ay": 20,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/stalinka_h",
+   "clad": "sandstone"
+  },
+  "r18c_west_stalinka_v_c1": {
+   "x": 237,
+   "y": 46,
+   "w": 16,
+   "h": 33,
+   "fw": 3,
+   "fd": 6,
+   "ax": 2,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/stalinka_v",
+   "clad": "brick"
+  },
+  "r18c_west_stalinka_v_c2": {
+   "x": 254,
+   "y": 46,
+   "w": 16,
+   "h": 33,
+   "fw": 3,
+   "fd": 6,
+   "ax": 2,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "of": "west/stalinka_v",
+   "clad": "sandstone"
+  },
+  "r18c_west_highrise_panel_c1": {
+   "x": 271,
+   "y": 46,
+   "w": 25,
+   "h": 51,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 44,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "lights": [
+    [
+     3,
+     12
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     5,
+     16
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     6,
+     18
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     1,
+     20
+    ],
+    [
+     4,
+     20
+    ],
+    [
+     7,
+     20
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     5,
+     22
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     3,
+     24
+    ],
+    [
+     6,
+     24
+    ],
+    [
+     9,
+     24
+    ],
+    [
+     1,
+     26
+    ],
+    [
+     4,
+     26
+    ],
+    [
+     7,
+     26
+    ],
+    [
+     10,
+     26
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     5,
+     28
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     9,
+     30
+    ],
+    [
+     1,
+     32
+    ],
+    [
+     4,
+     32
+    ],
+    [
+     7,
+     32
+    ],
+    [
+     10,
+     32
+    ],
+    [
+     2,
+     34
+    ],
+    [
+     5,
+     34
+    ],
+    [
+     8,
+     34
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     6,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     1,
+     38
+    ],
+    [
+     4,
+     38
+    ],
+    [
+     7,
+     38
+    ],
+    [
+     10,
+     38
+    ],
+    [
+     2,
+     40
+    ],
+    [
+     5,
+     40
+    ],
+    [
+     8,
+     40
+    ],
+    [
+     11,
+     40
+    ],
+    [
+     3,
+     42
+    ],
+    [
+     6,
+     42
+    ],
+    [
+     9,
+     42
+    ],
+    [
+     12,
+     42
+    ]
+   ],
+   "of": "west/highrise_panel",
+   "clad": "ochre"
+  },
+  "r18c_west_highrise_panel_c2": {
+   "x": 297,
+   "y": 46,
+   "w": 25,
+   "h": 51,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 44,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "west",
+   "lights": [
+    [
+     3,
+     12
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     5,
+     16
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     6,
+     18
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     1,
+     20
+    ],
+    [
+     4,
+     20
+    ],
+    [
+     7,
+     20
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     5,
+     22
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     3,
+     24
+    ],
+    [
+     6,
+     24
+    ],
+    [
+     9,
+     24
+    ],
+    [
+     1,
+     26
+    ],
+    [
+     4,
+     26
+    ],
+    [
+     7,
+     26
+    ],
+    [
+     10,
+     26
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     5,
+     28
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     9,
+     30
+    ],
+    [
+     1,
+     32
+    ],
+    [
+     4,
+     32
+    ],
+    [
+     7,
+     32
+    ],
+    [
+     10,
+     32
+    ],
+    [
+     2,
+     34
+    ],
+    [
+     5,
+     34
+    ],
+    [
+     8,
+     34
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     6,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     1,
+     38
+    ],
+    [
+     4,
+     38
+    ],
+    [
+     7,
+     38
+    ],
+    [
+     10,
+     38
+    ],
+    [
+     2,
+     40
+    ],
+    [
+     5,
+     40
+    ],
+    [
+     8,
+     40
+    ],
+    [
+     11,
+     40
+    ],
+    [
+     3,
+     42
+    ],
+    [
+     6,
+     42
+    ],
+    [
+     9,
+     42
+    ],
+    [
+     12,
+     42
+    ]
+   ],
+   "of": "west/highrise_panel",
+   "clad": "grey"
+  },
+  "r18c_usa_house_a_c1": {
+   "x": 323,
+   "y": 46,
+   "w": 12,
+   "h": 15,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 13,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_a",
+   "clad": "ochre"
+  },
+  "r18c_usa_house_a_c2": {
+   "x": 336,
+   "y": 46,
+   "w": 12,
+   "h": 15,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 13,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_a",
+   "clad": "sandstone"
+  },
+  "r18c_usa_house_b_c1": {
+   "x": 349,
+   "y": 46,
+   "w": 11,
+   "h": 12,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_b",
+   "clad": "grey"
+  },
+  "r18c_usa_house_b_c2": {
+   "x": 361,
+   "y": 46,
+   "w": 11,
+   "h": 12,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_b",
+   "clad": "ochre"
+  },
+  "r18c_usa_house_c_c1": {
+   "x": 373,
+   "y": 46,
+   "w": 12,
+   "h": 13,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_c",
+   "clad": "grey"
+  },
+  "r18c_usa_house_c_c2": {
+   "x": 386,
+   "y": 46,
+   "w": 12,
+   "h": 13,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_c",
+   "clad": "sandstone"
+  },
+  "r18c_usa_house_d_c1": {
+   "x": 399,
+   "y": 46,
+   "w": 11,
+   "h": 13,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_d",
+   "clad": "grey"
+  },
+  "r18c_usa_house_d_c2": {
+   "x": 411,
+   "y": 46,
+   "w": 11,
+   "h": 13,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/house_d",
+   "clad": "sandstone"
+  },
+  "r18c_usa_khrushchevka_h_c1": {
+   "x": 423,
+   "y": 46,
+   "w": 27,
+   "h": 16,
+   "fw": 6,
+   "fd": 2,
+   "ax": 1,
+   "ay": 15,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/khrushchevka_h",
+   "clad": "ochre"
+  },
+  "r18c_usa_khrushchevka_h_c2": {
+   "x": 451,
+   "y": 46,
+   "w": 27,
+   "h": 16,
+   "fw": 6,
+   "fd": 2,
+   "ax": 1,
+   "ay": 15,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/khrushchevka_h",
+   "clad": "sandstone"
+  },
+  "r18c_usa_khrushchevka_v_c1": {
+   "x": 479,
+   "y": 46,
+   "w": 12,
+   "h": 32,
+   "fw": 2,
+   "fd": 6,
+   "ax": 2,
+   "ay": 31,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/khrushchevka_v",
+   "clad": "sandstone"
+  },
+  "r18c_usa_khrushchevka_v_c2": {
+   "x": 492,
+   "y": 46,
+   "w": 12,
+   "h": 32,
+   "fw": 2,
+   "fd": 6,
+   "ax": 2,
+   "ay": 31,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/khrushchevka_v",
+   "clad": "ochre"
+  },
+  "r18c_usa_panel9_h_c1": {
+   "x": 1,
+   "y": 98,
+   "w": 37,
+   "h": 28,
+   "fw": 8,
+   "fd": 3,
+   "ax": 2,
+   "ay": 26,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/panel9_h",
+   "clad": "ochre"
+  },
+  "r18c_usa_panel9_h_c2": {
+   "x": 39,
+   "y": 98,
+   "w": 37,
+   "h": 28,
+   "fw": 8,
+   "fd": 3,
+   "ax": 2,
+   "ay": 26,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/panel9_h",
+   "clad": "sandstone"
+  },
+  "r18c_usa_panel9_v_c1": {
+   "x": 77,
+   "y": 98,
+   "w": 17,
+   "h": 46,
+   "fw": 3,
+   "fd": 8,
+   "ax": 2,
+   "ay": 44,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/panel9_v",
+   "clad": "ochre"
+  },
+  "r18c_usa_panel9_v_c2": {
+   "x": 95,
+   "y": 98,
+   "w": 17,
+   "h": 46,
+   "fw": 3,
+   "fd": 8,
+   "ax": 2,
+   "ay": 44,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/panel9_v",
+   "clad": "sandstone"
+  },
+  "r18c_usa_tower16_c1": {
+   "x": 113,
+   "y": 98,
+   "w": 20,
+   "h": 32,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 29,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/tower16",
+   "clad": "brick"
+  },
+  "r18c_usa_tower16_c2": {
+   "x": 134,
+   "y": 98,
+   "w": 20,
+   "h": 32,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 29,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/tower16",
+   "clad": "grey"
+  },
+  "r18c_usa_stalinka_h_c1": {
+   "x": 155,
+   "y": 98,
+   "w": 28,
+   "h": 21,
+   "fw": 6,
+   "fd": 3,
+   "ax": 2,
+   "ay": 20,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/stalinka_h",
+   "clad": "sandstone"
+  },
+  "r18c_usa_stalinka_h_c2": {
+   "x": 184,
+   "y": 98,
+   "w": 28,
+   "h": 21,
+   "fw": 6,
+   "fd": 3,
+   "ax": 2,
+   "ay": 20,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/stalinka_h",
+   "clad": "ochre"
+  },
+  "r18c_usa_stalinka_v_c1": {
+   "x": 213,
+   "y": 98,
+   "w": 15,
+   "h": 33,
+   "fw": 3,
+   "fd": 6,
+   "ax": 2,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/stalinka_v",
+   "clad": "sandstone"
+  },
+  "r18c_usa_stalinka_v_c2": {
+   "x": 229,
+   "y": 98,
+   "w": 15,
+   "h": 33,
+   "fw": 3,
+   "fd": 6,
+   "ax": 2,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "of": "usa/stalinka_v",
+   "clad": "brick"
+  },
+  "r18c_usa_highrise_panel_c1": {
+   "x": 245,
+   "y": 98,
+   "w": 24,
+   "h": 52,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 46,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "lights": [
+    [
+     6,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     9,
+     13
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     2,
+     17
+    ],
+    [
+     5,
+     17
+    ],
+    [
+     2,
+     20
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     6,
+     22
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     10,
+     24
+    ],
+    [
+     2,
+     26
+    ],
+    [
+     5,
+     26
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     9,
+     28
+    ],
+    [
+     1,
+     30
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     2,
+     32
+    ],
+    [
+     5,
+     32
+    ],
+    [
+     6,
+     34
+    ],
+    [
+     9,
+     34
+    ],
+    [
+     1,
+     36
+    ],
+    [
+     4,
+     36
+    ],
+    [
+     7,
+     36
+    ],
+    [
+     10,
+     36
+    ],
+    [
+     2,
+     38
+    ],
+    [
+     5,
+     38
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     9,
+     40
+    ],
+    [
+     7,
+     42
+    ],
+    [
+     10,
+     42
+    ],
+    [
+     11,
+     44
+    ]
+   ],
+   "of": "usa/highrise_panel",
+   "clad": "ochre"
+  },
+  "r18c_usa_highrise_panel_c2": {
+   "x": 270,
+   "y": 98,
+   "w": 24,
+   "h": 52,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 46,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "usa",
+   "lights": [
+    [
+     6,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     9,
+     13
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     2,
+     17
+    ],
+    [
+     5,
+     17
+    ],
+    [
+     2,
+     20
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     6,
+     22
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     10,
+     24
+    ],
+    [
+     2,
+     26
+    ],
+    [
+     5,
+     26
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     9,
+     28
+    ],
+    [
+     1,
+     30
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     2,
+     32
+    ],
+    [
+     5,
+     32
+    ],
+    [
+     6,
+     34
+    ],
+    [
+     9,
+     34
+    ],
+    [
+     1,
+     36
+    ],
+    [
+     4,
+     36
+    ],
+    [
+     7,
+     36
+    ],
+    [
+     10,
+     36
+    ],
+    [
+     2,
+     38
+    ],
+    [
+     5,
+     38
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     9,
+     40
+    ],
+    [
+     7,
+     42
+    ],
+    [
+     10,
+     42
+    ],
+    [
+     11,
+     44
+    ]
+   ],
+   "of": "usa/highrise_panel",
+   "clad": "sandstone"
+  },
+  "r18c_asia_house_a_c1": {
+   "x": 295,
+   "y": 98,
+   "w": 11,
+   "h": 14,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_a",
+   "clad": "grey"
+  },
+  "r18c_asia_house_a_c2": {
+   "x": 307,
+   "y": 98,
+   "w": 11,
+   "h": 14,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_a",
+   "clad": "sandstone"
+  },
+  "r18c_asia_house_b_c1": {
+   "x": 319,
+   "y": 98,
+   "w": 12,
+   "h": 12,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_b",
+   "clad": "sandstone"
+  },
+  "r18c_asia_house_b_c2": {
+   "x": 332,
+   "y": 98,
+   "w": 12,
+   "h": 12,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 11,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_b",
+   "clad": "brick"
+  },
+  "r18c_asia_house_c_c1": {
+   "x": 345,
+   "y": 98,
+   "w": 12,
+   "h": 17,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 15,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_c",
+   "clad": "ochre"
+  },
+  "r18c_asia_house_c_c2": {
+   "x": 358,
+   "y": 98,
+   "w": 12,
+   "h": 17,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 15,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_c",
+   "clad": "sandstone"
+  },
+  "r18c_asia_house_d_c1": {
+   "x": 371,
+   "y": 98,
+   "w": 11,
+   "h": 16,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_d",
+   "clad": "sandstone"
+  },
+  "r18c_asia_house_d_c2": {
+   "x": 383,
+   "y": 98,
+   "w": 11,
+   "h": 16,
+   "fw": 2,
+   "fd": 2,
+   "ax": 2,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/house_d",
+   "clad": "brick"
+  },
+  "r18c_asia_khrushchevka_h_c1": {
+   "x": 395,
+   "y": 98,
+   "w": 28,
+   "h": 20,
+   "fw": 6,
+   "fd": 2,
+   "ax": 2,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/khrushchevka_h",
+   "clad": "ochre"
+  },
+  "r18c_asia_khrushchevka_h_c2": {
+   "x": 424,
+   "y": 98,
+   "w": 28,
+   "h": 20,
+   "fw": 6,
+   "fd": 2,
+   "ax": 2,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/khrushchevka_h",
+   "clad": "sandstone"
+  },
+  "r18c_asia_khrushchevka_v_c1": {
+   "x": 453,
+   "y": 98,
+   "w": 13,
+   "h": 33,
+   "fw": 2,
+   "fd": 6,
+   "ax": 2,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/khrushchevka_v",
+   "clad": "sandstone"
+  },
+  "r18c_asia_khrushchevka_v_c2": {
+   "x": 467,
+   "y": 98,
+   "w": 13,
+   "h": 33,
+   "fw": 2,
+   "fd": 6,
+   "ax": 2,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/khrushchevka_v",
+   "clad": "ochre"
+  },
+  "r18c_asia_panel9_h_c1": {
+   "x": 1,
+   "y": 151,
+   "w": 38,
+   "h": 26,
+   "fw": 8,
+   "fd": 3,
+   "ax": 2,
+   "ay": 24,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/panel9_h",
+   "clad": "sandstone"
+  },
+  "r18c_asia_panel9_h_c2": {
+   "x": 40,
+   "y": 151,
+   "w": 38,
+   "h": 26,
+   "fw": 8,
+   "fd": 3,
+   "ax": 2,
+   "ay": 24,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/panel9_h",
+   "clad": "ochre"
+  },
+  "r18c_asia_panel9_v_c1": {
+   "x": 79,
+   "y": 151,
+   "w": 18,
+   "h": 46,
+   "fw": 3,
+   "fd": 8,
+   "ax": 2,
+   "ay": 44,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/panel9_v",
+   "clad": "ochre"
+  },
+  "r18c_asia_panel9_v_c2": {
+   "x": 98,
+   "y": 151,
+   "w": 18,
+   "h": 46,
+   "fw": 3,
+   "fd": 8,
+   "ax": 2,
+   "ay": 44,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/panel9_v",
+   "clad": "sandstone"
+  },
+  "r18c_asia_tower16_c1": {
+   "x": 117,
+   "y": 151,
+   "w": 20,
+   "h": 34,
+   "fw": 3,
+   "fd": 3,
+   "ax": 2,
+   "ay": 31,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/tower16",
+   "clad": "brick"
+  },
+  "r18c_asia_tower16_c2": {
+   "x": 138,
+   "y": 151,
+   "w": 20,
+   "h": 34,
+   "fw": 3,
+   "fd": 3,
+   "ax": 2,
+   "ay": 31,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/tower16",
+   "clad": "ochre"
+  },
+  "r18c_asia_stalinka_h_c1": {
+   "x": 159,
+   "y": 151,
+   "w": 27,
+   "h": 21,
+   "fw": 6,
+   "fd": 3,
+   "ax": 1,
+   "ay": 20,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/stalinka_h",
+   "clad": "ochre"
+  },
+  "r18c_asia_stalinka_h_c2": {
+   "x": 187,
+   "y": 151,
+   "w": 27,
+   "h": 21,
+   "fw": 6,
+   "fd": 3,
+   "ax": 1,
+   "ay": 20,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/stalinka_h",
+   "clad": "sandstone"
+  },
+  "r18c_asia_stalinka_v_c1": {
+   "x": 215,
+   "y": 151,
+   "w": 15,
+   "h": 33,
+   "fw": 3,
+   "fd": 6,
+   "ax": 1,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/stalinka_v",
+   "clad": "sandstone"
+  },
+  "r18c_asia_stalinka_v_c2": {
+   "x": 231,
+   "y": 151,
+   "w": 15,
+   "h": 33,
+   "fw": 3,
+   "fd": 6,
+   "ax": 1,
+   "ay": 32,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "of": "asia/stalinka_v",
+   "clad": "ochre"
+  },
+  "r18c_asia_highrise_panel_c1": {
+   "x": 247,
+   "y": 151,
+   "w": 27,
+   "h": 57,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 50,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "lights": [
+    [
+     2,
+     14
+    ],
+    [
+     5,
+     14
+    ],
+    [
+     3,
+     16
+    ],
+    [
+     6,
+     16
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     1,
+     18
+    ],
+    [
+     7,
+     18
+    ],
+    [
+     10,
+     18
+    ],
+    [
+     2,
+     20
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     3,
+     22
+    ],
+    [
+     6,
+     22
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     10,
+     24
+    ],
+    [
+     2,
+     26
+    ],
+    [
+     5,
+     26
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     9,
+     28
+    ],
+    [
+     1,
+     30
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     2,
+     32
+    ],
+    [
+     5,
+     32
+    ],
+    [
+     3,
+     34
+    ],
+    [
+     6,
+     34
+    ],
+    [
+     9,
+     34
+    ],
+    [
+     1,
+     36
+    ],
+    [
+     7,
+     36
+    ],
+    [
+     10,
+     36
+    ],
+    [
+     2,
+     38
+    ],
+    [
+     5,
+     38
+    ],
+    [
+     3,
+     40
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     9,
+     40
+    ],
+    [
+     1,
+     42
+    ],
+    [
+     7,
+     42
+    ],
+    [
+     10,
+     42
+    ],
+    [
+     2,
+     44
+    ],
+    [
+     5,
+     44
+    ],
+    [
+     3,
+     46
+    ],
+    [
+     6,
+     46
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     7,
+     48
+    ]
+   ],
+   "of": "asia/highrise_panel",
+   "clad": "sandstone"
+  },
+  "r18c_asia_highrise_panel_c2": {
+   "x": 275,
+   "y": 151,
+   "w": 27,
+   "h": 57,
+   "fw": 3,
+   "fd": 3,
+   "ax": 3,
+   "ay": 50,
+   "frames": 1,
+   "fps": 0,
+   "kind": "building",
+   "shadow": "rock_deep",
+   "style": "asia",
+   "lights": [
+    [
+     2,
+     14
+    ],
+    [
+     5,
+     14
+    ],
+    [
+     3,
+     16
+    ],
+    [
+     6,
+     16
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     1,
+     18
+    ],
+    [
+     7,
+     18
+    ],
+    [
+     10,
+     18
+    ],
+    [
+     2,
+     20
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     3,
+     22
+    ],
+    [
+     6,
+     22
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     10,
+     24
+    ],
+    [
+     2,
+     26
+    ],
+    [
+     5,
+     26
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     9,
+     28
+    ],
+    [
+     1,
+     30
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     2,
+     32
+    ],
+    [
+     5,
+     32
+    ],
+    [
+     3,
+     34
+    ],
+    [
+     6,
+     34
+    ],
+    [
+     9,
+     34
+    ],
+    [
+     1,
+     36
+    ],
+    [
+     7,
+     36
+    ],
+    [
+     10,
+     36
+    ],
+    [
+     2,
+     38
+    ],
+    [
+     5,
+     38
+    ],
+    [
+     3,
+     40
+    ],
+    [
+     6,
+     40
+    ],
+    [
+     9,
+     40
+    ],
+    [
+     1,
+     42
+    ],
+    [
+     7,
+     42
+    ],
+    [
+     10,
+     42
+    ],
+    [
+     2,
+     44
+    ],
+    [
+     5,
+     44
+    ],
+    [
+     3,
+     46
+    ],
+    [
+     6,
+     46
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     7,
+     48
+    ]
+   ],
+   "of": "asia/highrise_panel",
+   "clad": "brick"
+  }
+ }
+}

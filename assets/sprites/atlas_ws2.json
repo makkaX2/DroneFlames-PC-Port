@@ -1,0 +1,67 @@
+{
+ "cell_px": 4,
+ "image": "atlas_ws2.png",
+ "size": [
+  64,
+  64
+ ],
+ "palette": "palettes/main_named.json",
+ "sprites": {
+  "ws2_medal_b": {
+   "x": 1,
+   "y": 1,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  },
+  "ws2_medal_s": {
+   "x": 18,
+   "y": 1,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  },
+  "ws2_medal_g": {
+   "x": 35,
+   "y": 1,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  },
+  "ws2_medal_p": {
+   "x": 1,
+   "y": 18,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  },
+  "ws2_medal_g_red": {
+   "x": 18,
+   "y": 18,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  },
+  "ws2_medal_r_red": {
+   "x": 35,
+   "y": 18,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  },
+  "ws2_bell": {
+   "x": 1,
+   "y": 35,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  },
+  "ws2_bell_on": {
+   "x": 18,
+   "y": 35,
+   "w": 16,
+   "h": 16,
+   "frames": 1
+  }
+ }
+}

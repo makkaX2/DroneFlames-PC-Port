@@ -1,0 +1,14 @@
+remote: warning: File addons/df_game/lib/bridge.part_04 is 90.00 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File DroneFlames.x86_64 is 82.73 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File addons/df_game/lib/bridge.part_00 is 90.00 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File addons/df_game/lib/bridge.part_01 is 90.00 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File addons/df_game/lib/bridge.part_02 is 90.00 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File addons/df_game/lib/bridge.part_03 is 90.00 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: error: Trace: 7c89b0981863b4a12884e64c993b55bd1d8a27fca013fab57a3a3c3190dbc08d        
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File addons/df_game/lib/libdf_game.linux.template_debug.x86_64.so is 463.51 MB; this exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+remote: pre-receive hook declined
+To https://github.com/defixdev/DroneFlames-PC.git
+ ! [remote rejected] HEAD -> v0.41 (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/defixdev/DroneFlames-PC.git'

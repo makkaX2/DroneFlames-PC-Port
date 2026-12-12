@@ -1,0 +1,29 @@
+; GAMECPP (docs/GAME_NATIVE.md): the game code in C++ (native/df_game, godot-cpp 4.5). No GDScript fallback for a
+; ported class. Shipping: Android, iOS; macOS debug = the editor and tools/check only. Build: native/df_game/build_all.sh.
+[configuration]
+
+entry_symbol = "df_game_init"
+compatibility_minimum = 4.5
+reloadable = false
+
+[libraries]
+
+macos.debug = "lib/libdf_game.macos.template_debug.universal.dylib"
+ios.debug = "lib/libdf_game.ios.template_debug.xcframework"
+ios.release = "lib/libdf_game.ios.template_release.xcframework"
+android.debug.arm64 = "lib/libdf_game.android.template_debug.arm64.so"
+android.release.arm64 = "lib/libdf_game.android.template_release.arm64.so"
+android.debug.x86_64 = "lib/libdf_game.android.template_debug.x86_64.so"
+android.release.x86_64 = "lib/libdf_game.android.template_release.x86_64.so"
+; ARM32: 32-bit Android (armeabi-v7a); ILP32 audit — docs/GAME_NATIVE.md «ARM32». debug.arm32 = the release build for now
+; (no template_debug arm32 build yet; the GDExtension ABI is the same)
+android.debug.arm32 = "lib/libdf_game.android.template_release.arm32.so"
+android.release.arm32 = "lib/libdf_game.android.template_release.arm32.so"
+; PCPORT (kiwy, 2026-11-11): Windows x86_64 (llvm-mingw; built natively on Windows or on the Mac: build_all.sh windows)
+windows.debug.x86_64 = "lib/libdf_game.windows.template_debug.x86_64.dll"
+windows.release.x86_64 = "lib/libdf_game.windows.template_release.x86_64.dll"
+
+; Linux x86_64 (official PC build: libdf_game_pc_bridge.so, droneflames.fun 0.41.80.1)
+linux.debug.x86_64 = "lib/libdf_game.linux.template_debug.x86_64.so"
+linux.release.x86_64 = "lib/libdf_game.linux.template_release.x86_64.so"
+

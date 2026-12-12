@@ -1,0 +1,290 @@
+{
+ "image": "atlas_ideo410_glow.png",
+ "size": [
+  503,
+  50
+ ],
+ "note": "R410 IDEO: night light of each monument, additive (premultiplied colour), same anchor as the sprite",
+ "sprites": {
+  "mon_democracy_s_glow": {
+   "x": 340,
+   "y": 1,
+   "w": 16,
+   "h": 19,
+   "ax": 4,
+   "ay": 17,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_democracy_m_glow": {
+   "x": 126,
+   "y": 1,
+   "w": 20,
+   "h": 26,
+   "ax": 4,
+   "ay": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_democracy_l_glow": {
+   "x": 76,
+   "y": 1,
+   "w": 24,
+   "h": 28,
+   "ax": 4,
+   "ay": 26,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_democracy_d_glow": {
+   "x": 451,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "ax": 4,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_communism_s_glow": {
+   "x": 391,
+   "y": 1,
+   "w": 16,
+   "h": 17,
+   "ax": 4,
+   "ay": 15,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_communism_m_glow": {
+   "x": 193,
+   "y": 1,
+   "w": 20,
+   "h": 24,
+   "ax": 4,
+   "ay": 22,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_communism_l_glow": {
+   "x": 1,
+   "y": 1,
+   "w": 24,
+   "h": 33,
+   "ax": 4,
+   "ay": 31,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_communism_d_glow": {
+   "x": 464,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "ax": 4,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_socialism_s_glow": {
+   "x": 357,
+   "y": 1,
+   "w": 16,
+   "h": 19,
+   "ax": 4,
+   "ay": 17,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_socialism_m_glow": {
+   "x": 281,
+   "y": 1,
+   "w": 20,
+   "h": 21,
+   "ax": 4,
+   "ay": 19,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_socialism_l_glow": {
+   "x": 147,
+   "y": 1,
+   "w": 24,
+   "h": 26,
+   "ax": 4,
+   "ay": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_socialism_d_glow": {
+   "x": 408,
+   "y": 1,
+   "w": 12,
+   "h": 16,
+   "ax": 4,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_nationalism_s_glow": {
+   "x": 374,
+   "y": 1,
+   "w": 16,
+   "h": 18,
+   "ax": 4,
+   "ay": 16,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_nationalism_m_glow": {
+   "x": 260,
+   "y": 1,
+   "w": 20,
+   "h": 22,
+   "ax": 4,
+   "ay": 20,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_nationalism_l_glow": {
+   "x": 51,
+   "y": 1,
+   "w": 24,
+   "h": 29,
+   "ax": 4,
+   "ay": 27,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_nationalism_d_glow": {
+   "x": 477,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "ax": 4,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_monarchy_s_glow": {
+   "x": 421,
+   "y": 1,
+   "w": 16,
+   "h": 16,
+   "ax": 4,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_monarchy_m_glow": {
+   "x": 172,
+   "y": 1,
+   "w": 20,
+   "h": 25,
+   "ax": 4,
+   "ay": 23,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_monarchy_l_glow": {
+   "x": 101,
+   "y": 1,
+   "w": 24,
+   "h": 28,
+   "ax": 4,
+   "ay": 26,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_monarchy_d_glow": {
+   "x": 490,
+   "y": 1,
+   "w": 12,
+   "h": 14,
+   "ax": 4,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_junta_s_glow": {
+   "x": 1,
+   "y": 35,
+   "w": 16,
+   "h": 14,
+   "ax": 4,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_junta_m_glow": {
+   "x": 302,
+   "y": 1,
+   "w": 20,
+   "h": 21,
+   "ax": 4,
+   "ay": 19,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_junta_l_glow": {
+   "x": 26,
+   "y": 1,
+   "w": 24,
+   "h": 31,
+   "ax": 4,
+   "ay": 29,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_junta_d_glow": {
+   "x": 18,
+   "y": 35,
+   "w": 12,
+   "h": 14,
+   "ax": 4,
+   "ay": 12,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_technocracy_s_glow": {
+   "x": 323,
+   "y": 1,
+   "w": 16,
+   "h": 20,
+   "ax": 4,
+   "ay": 18,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_technocracy_m_glow": {
+   "x": 214,
+   "y": 1,
+   "w": 20,
+   "h": 23,
+   "ax": 4,
+   "ay": 21,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_technocracy_l_glow": {
+   "x": 235,
+   "y": 1,
+   "w": 24,
+   "h": 23,
+   "ax": 4,
+   "ay": 21,
+   "frames": 1,
+   "fps": 0
+  },
+  "mon_technocracy_d_glow": {
+   "x": 438,
+   "y": 1,
+   "w": 12,
+   "h": 16,
+   "ax": 4,
+   "ay": 14,
+   "frames": 1,
+   "fps": 0
+  }
+ }
+}

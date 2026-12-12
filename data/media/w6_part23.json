@@ -1,0 +1,331 @@
+[
+ {
+  "type": "post",
+  "id": "w6_p23_tick_001",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда сказал «я знаю этот фарватер с закрытыми глазами» — и закрыл глаза."
+  ],
+  "img": "absurd_ship_aground",
+  "react": {
+   "like": 0.25,
+   "lol": 0.57,
+   "wow": 0.12,
+   "angry": 0.06
+  },
+  "comments": "w6c_navy"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_002",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда два шпиона узнали друг друга на одной вечеринке и решили не портить вечер."
+  ],
+  "img": "absurd_vacuum_plans",
+  "react": {
+   "like": 0.23,
+   "lol": 0.63,
+   "wow": 0.09,
+   "angry": 0.05
+  },
+  "comments": "w6c_spy"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_003",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Контрразведка страны {B}, когда поймала шпиона, а он оказался их собственным, просто забыл пароль."
+  ],
+  "img": "absurd_vacuum_plans",
+  "react": {
+   "like": 0.19,
+   "lol": 0.64,
+   "wow": 0.12,
+   "angry": 0.05
+  },
+  "comments": "w6c_spy"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_004",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда в протоколе встречи написано «конструктивно», а все помнят, как было."
+  ],
+  "img": "absurd_round_table",
+  "react": {
+   "like": 0.17,
+   "lol": 0.71,
+   "wow": 0.08,
+   "angry": 0.05
+  },
+  "comments": "w6c_diplo"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_005",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда танки стоят в пробке, а пешеходы с колясками их обгоняют."
+  ],
+  "img": "absurd_tank_traffic",
+  "react": {
+   "like": 0.23,
+   "lol": 0.64,
+   "wow": 0.08,
+   "angry": 0.05
+  },
+  "comments": "w6c_army"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_006",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда твоя армия — самая мощная в регионе, но только пока нет пробок."
+  ],
+  "img": "absurd_tank_traffic",
+  "react": {
+   "like": 0.2,
+   "lol": 0.66,
+   "wow": 0.09,
+   "angry": 0.05
+  },
+  "comments": "w6c_army"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_007",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Министерство информации страны {A}, когда опровергает новость, которую само же и выпустило час назад."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.24,
+   "lol": 0.59,
+   "wow": 0.12,
+   "angry": 0.04
+  },
+  "comments": "w6c_propaganda"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_008",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда пропаганда так громко хвалит экономику, что граждане идут в магазин проверить."
+  ],
+  "img": "absurd_poster",
+  "react": {
+   "like": 0.17,
+   "lol": 0.69,
+   "wow": 0.09,
+   "angry": 0.05
+  },
+  "comments": "w6c_propaganda"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_009",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда депутаты три дня обсуждали закон, а потом проголосовали за 15 секунд, потому что начался обед."
+  ],
+  "img": "parliament",
+  "react": {
+   "like": 0.23,
+   "lol": 0.59,
+   "wow": 0.12,
+   "angry": 0.05
+  },
+  "comments": "w6c_bureau"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_010",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда аналитик говорит «рынок стабилизировался», а график похож на кардиограмму рок-концерта."
+  ],
+  "img": "market_prices",
+  "react": {
+   "like": 0.22,
+   "lol": 0.6,
+   "wow": 0.11,
+   "angry": 0.06
+  },
+  "comments": "w6c_econ"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_011",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Минфин страны {A}, когда в бюджете дыра, а он предлагает её «оптимистично переосмыслить»."
+  ],
+  "img": "market_prices",
+  "react": {
+   "like": 0.2,
+   "lol": 0.66,
+   "wow": 0.1,
+   "angry": 0.04
+  },
+  "comments": "w6c_econ"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_012",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда очередь на заправке такая длинная, что в ней уже выбрали старосту."
+  ],
+  "img": "fuel_queue",
+  "react": {
+   "like": 0.22,
+   "lol": 0.6,
+   "wow": 0.12,
+   "angry": 0.05
+  },
+  "comments": "w6c_econ"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_013",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Когда пресс-секретарь сказал «без комментариев» с таким выражением лица, что всё стало понятно."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.19,
+   "lol": 0.63,
+   "wow": 0.11,
+   "angry": 0.07
+  },
+  "comments": "w6c_bureau"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_014",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Официальный представитель МИД страны {B}, когда в вопросе журналиста слишком много правды."
+  ],
+  "img": "press_podium",
+  "react": {
+   "like": 0.21,
+   "lol": 0.65,
+   "wow": 0.09,
+   "angry": 0.05
+  },
+  "comments": "w6c_bureau"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_015",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Пограничники стран {A} и {B}, когда 20 лет охраняют один шлагбаум и уже знают о жизни друг друга всё."
+  ],
+  "img": "troops_border",
+  "react": {
+   "like": 0.21,
+   "lol": 0.62,
+   "wow": 0.11,
+   "angry": 0.06
+  },
+  "comments": "w6c_army"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_016",
+  "ch": "absurd",
+  "on": "tick",
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Пограничники стран {A} и {B} видят у соседей войска и пишут в отчёте «наблюдаем», а соседи пишут «наблюдаем, как наблюдают». Отчёты обеих сторон совпадают дословно."
+  ],
+  "img": "troops_border",
+  "react": {
+   "like": 0.25,
+   "lol": 0.59,
+   "wow": 0.09,
+   "angry": 0.06
+  },
+  "comments": "w6c_army"
+ },
+ {
+  "type": "post",
+  "id": "w6_p23_tick_017",
+  "ch": "absurd",
+  "on": "tick",
+  "when": [
+   [
+    "season",
+    "winter"
+   ]
+  ],
+  "prio": 14,
+  "cool": 7200,
+  "text": [
+   "Генштаб, когда зима опять «пришла неожиданно» — в декабре."
+  ],
+  "img": "winter_smoke",
+  "react": {
+   "like": 0.23,
+   "lol": 0.6,
+   "wow": 0.11,
+   "angry": 0.05
+  },
+  "comments": "w6c_winter"
+ }
+]

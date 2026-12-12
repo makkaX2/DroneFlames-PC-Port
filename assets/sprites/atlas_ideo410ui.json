@@ -1,0 +1,218 @@
+{
+ "image": "atlas_ideo410ui.png",
+ "size": [
+  254,
+  128
+ ],
+ "note": "R410 IDEO: ideology icons ideo_<key> (24) / ideo_<key>_48 (48), order = Ideology index; + ideo_random / ideo_off (setup cards)",
+ "sprites": {
+  "ideo_democracy": {
+   "x": 202,
+   "y": 52,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_democracy_48": {
+   "x": 2,
+   "y": 2,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_communism": {
+   "x": 228,
+   "y": 52,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_communism_48": {
+   "x": 52,
+   "y": 2,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_socialism": {
+   "x": 2,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_socialism_48": {
+   "x": 102,
+   "y": 2,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_nationalism": {
+   "x": 28,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_nationalism_48": {
+   "x": 152,
+   "y": 2,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_monarchy": {
+   "x": 54,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_monarchy_48": {
+   "x": 202,
+   "y": 2,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_junta": {
+   "x": 80,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_junta_48": {
+   "x": 2,
+   "y": 52,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_technocracy": {
+   "x": 106,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_technocracy_48": {
+   "x": 52,
+   "y": 52,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_random": {
+   "x": 132,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_random_48": {
+   "x": 102,
+   "y": 52,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_off": {
+   "x": 158,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_off_48": {
+   "x": 152,
+   "y": 52,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_liberalism": {
+   "x": 202,
+   "y": 52,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_liberalism_48": {
+   "x": 2,
+   "y": 2,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_conservatism": {
+   "x": 54,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_conservatism_48": {
+   "x": 202,
+   "y": 2,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_militarism": {
+   "x": 80,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_militarism_48": {
+   "x": 2,
+   "y": 52,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_progressivism": {
+   "x": 106,
+   "y": 102,
+   "w": 24,
+   "h": 24,
+   "frames": 1,
+   "fps": 0
+  },
+  "ideo_progressivism_48": {
+   "x": 52,
+   "y": 52,
+   "w": 48,
+   "h": 48,
+   "frames": 1,
+   "fps": 0
+  }
+ }
+}

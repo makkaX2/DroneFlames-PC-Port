@@ -1,0 +1,748 @@
+{
+ "explosion_s": {
+  "fw": 29,
+  "fh": 29,
+  "ax": 14,
+  "ay": 14,
+  "frames": 5,
+  "fps": 14,
+  "src": "atlas_fx.png:explosion_s 12x12"
+ },
+ "explosion_m": {
+  "fw": 58,
+  "fh": 58,
+  "ax": 29,
+  "ay": 29,
+  "frames": 7,
+  "fps": 14,
+  "src": "atlas_fx.png:explosion_m 24x24"
+ },
+ "explosion_l": {
+  "fw": 154,
+  "fh": 154,
+  "ax": 77,
+  "ay": 77,
+  "frames": 14,
+  "fps": 14,
+  "src": "atlas_fx2.png:explosion_l 64x64"
+ },
+ "hit_small": {
+  "fw": 24,
+  "fh": 24,
+  "ax": 12,
+  "ay": 12,
+  "frames": 6,
+  "fps": 16,
+  "src": "atlas_fx4.png:hit_small 10x10"
+ },
+ "tank_blast": {
+  "fw": 96,
+  "fh": 96,
+  "ax": 48,
+  "ay": 48,
+  "frames": 10,
+  "fps": 14,
+  "src": "atlas_fx3.png:tank_blast 40x40"
+ },
+ "x_ball": {
+  "fw": 202,
+  "fh": 158,
+  "ax": 101,
+  "ay": 134,
+  "frames": 15,
+  "fps": 14,
+  "src": "atlas_fx314.png:x_ball 84x66"
+ },
+ "x_cruise": {
+  "fw": 134,
+  "fh": 110,
+  "ax": 67,
+  "ay": 96,
+  "frames": 13,
+  "fps": 15,
+  "src": "atlas_fx314.png:x_cruise 56x46"
+ },
+ "x_fpv": {
+  "fw": 53,
+  "fh": 53,
+  "ax": 26,
+  "ay": 43,
+  "frames": 10,
+  "fps": 16,
+  "src": "atlas_fx314.png:x_fpv 22x22"
+ },
+ "x_hyper": {
+  "fw": 202,
+  "fh": 158,
+  "ax": 101,
+  "ay": 134,
+  "frames": 15,
+  "fps": 15,
+  "src": "atlas_fx314.png:x_hyper 84x66"
+ },
+ "x_kab": {
+  "fw": 144,
+  "fh": 149,
+  "ax": 72,
+  "ay": 130,
+  "frames": 12,
+  "fps": 14,
+  "src": "atlas_fx314.png:x_kab 60x62"
+ },
+ "x_mine": {
+  "fw": 58,
+  "fh": 77,
+  "ax": 29,
+  "ay": 67,
+  "frames": 10,
+  "fps": 16,
+  "src": "atlas_fx314.png:x_mine 24x32"
+ },
+ "x_mlrs": {
+  "fw": 96,
+  "fh": 72,
+  "ax": 48,
+  "ay": 58,
+  "frames": 12,
+  "fps": 18,
+  "src": "atlas_fx314.png:x_mlrs 40x30"
+ },
+ "x_shell": {
+  "fw": 77,
+  "fh": 82,
+  "ax": 38,
+  "ay": 70,
+  "frames": 11,
+  "fps": 16,
+  "src": "atlas_fx314.png:x_shell 32x34"
+ },
+ "shell_burst": {
+  "fw": 67,
+  "fh": 72,
+  "ax": 34,
+  "ay": 70,
+  "frames": 9,
+  "fps": 14,
+  "src": "atlas_fx6.png:shell_burst 28x30"
+ },
+ "rocket_burst": {
+  "fw": 53,
+  "fh": 58,
+  "ax": 26,
+  "ay": 55,
+  "frames": 8,
+  "fps": 15,
+  "src": "atlas_fx6.png:rocket_burst 22x24"
+ },
+ "grenade_burst": {
+  "fw": 29,
+  "fh": 29,
+  "ax": 14,
+  "ay": 24,
+  "frames": 6,
+  "fps": 16,
+  "src": "atlas_fx6.png:grenade_burst 12x12"
+ },
+ "mortar_burst": {
+  "fw": 43,
+  "fh": 48,
+  "ax": 22,
+  "ay": 46,
+  "frames": 7,
+  "fps": 15,
+  "src": "atlas_fx6.png:mortar_burst 18x20"
+ },
+ "atgm_hit": {
+  "fw": 58,
+  "fh": 58,
+  "ax": 29,
+  "ay": 55,
+  "frames": 8,
+  "fps": 14,
+  "src": "atlas_fx5.png:atgm_hit 24x24"
+ },
+ "dirt_burst": {
+  "fw": 34,
+  "fh": 34,
+  "ax": 17,
+  "ay": 31,
+  "frames": 7,
+  "fps": 16,
+  "src": "atlas_fx5.png:dirt_burst 14x14"
+ },
+ "era_pop": {
+  "fw": 34,
+  "fh": 38,
+  "ax": 17,
+  "ay": 31,
+  "frames": 7,
+  "fps": 14,
+  "src": "atlas_fx314.png:era_pop 14x16"
+ },
+ "fire_small": {
+  "fw": 14,
+  "fh": 19,
+  "ax": 7,
+  "ay": 19,
+  "frames": 4,
+  "fps": 10,
+  "src": "atlas_fx.png:fire_small 6x8"
+ },
+ "fire_big_loop": {
+  "fw": 34,
+  "fh": 48,
+  "ax": 17,
+  "ay": 48,
+  "frames": 8,
+  "fps": 10,
+  "src": "atlas_fx3.png:fire_big_loop 14x20"
+ },
+ "smoke_loop": {
+  "fw": 29,
+  "fh": 38,
+  "ax": 14,
+  "ay": 38,
+  "frames": 8,
+  "fps": 8,
+  "src": "atlas_fx.png:smoke_loop 12x16"
+ },
+ "smoke_black_loop": {
+  "fw": 29,
+  "fh": 38,
+  "ax": 14,
+  "ay": 38,
+  "frames": 8,
+  "fps": 8,
+  "src": "atlas_fx.png:smoke_black_loop 12x16"
+ },
+ "smoke_column_loop": {
+  "fw": 62,
+  "fh": 125,
+  "ax": 31,
+  "ay": 125,
+  "frames": 10,
+  "fps": 7,
+  "src": "atlas_fx3.png:smoke_column_loop 26x52"
+ },
+ "dmg_smoke_loop": {
+  "fw": 24,
+  "fh": 43,
+  "ax": 10,
+  "ay": 38,
+  "frames": 8,
+  "fps": 8,
+  "src": "atlas_fx314.png:dmg_smoke_loop 10x18"
+ },
+ "cookoff_jet_loop": {
+  "fw": 36,
+  "fh": 82,
+  "ax": 17,
+  "ay": 79,
+  "frames": 6,
+  "fps": 14,
+  "src": "atlas_fx314.png:cookoff_jet_loop 15x34"
+ },
+ "muzzle_flash": {
+  "fw": 17,
+  "fh": 17,
+  "ax": 7,
+  "ay": 7,
+  "frames": 3,
+  "fps": 20,
+  "src": "atlas_fx4.png:muzzle_flash 7x7"
+ },
+ "tank_shot": {
+  "fw": 29,
+  "fh": 29,
+  "ax": 14,
+  "ay": 14,
+  "frames": 5,
+  "fps": 16,
+  "src": "atlas_fx4.png:tank_shot 12x12"
+ },
+ "arty_flash": {
+  "fw": 43,
+  "fh": 34,
+  "ax": 22,
+  "ay": 17,
+  "frames": 6,
+  "fps": 16,
+  "src": "atlas_fx6.png:arty_flash 18x14"
+ },
+ "mortar_flash": {
+  "fw": 19,
+  "fh": 29,
+  "ax": 10,
+  "ay": 22,
+  "frames": 5,
+  "fps": 18,
+  "src": "atlas_fx6.png:mortar_flash 8x12"
+ },
+ "tel_flash": {
+  "fw": 77,
+  "fh": 77,
+  "ax": 38,
+  "ay": 38,
+  "frames": 6,
+  "fps": 16,
+  "src": "atlas_fx2.png:tel_flash 32x32"
+ },
+ "intercept_flash": {
+  "fw": 43,
+  "fh": 43,
+  "ax": 22,
+  "ay": 22,
+  "frames": 6,
+  "fps": 18,
+  "src": "atlas_fx4.png:intercept_flash 18x18"
+ },
+ "atgm_launch": {
+  "fw": 34,
+  "fh": 24,
+  "ax": 17,
+  "ay": 12,
+  "frames": 6,
+  "fps": 16,
+  "src": "atlas_fx5.png:atgm_launch 14x10"
+ },
+ "launch_cloud": {
+  "fw": 192,
+  "fh": 106,
+  "ax": 96,
+  "ay": 106,
+  "frames": 16,
+  "fps": 8,
+  "src": "atlas_fx2.png:launch_cloud 80x44"
+ },
+ "rpg_backblast": {
+  "fw": 29,
+  "fh": 19,
+  "ax": 14,
+  "ay": 10,
+  "frames": 5,
+  "fps": 18,
+  "src": "atlas_fx5.png:rpg_backblast 12x8"
+ },
+ "mlrs_launch": {
+  "fw": 29,
+  "fh": 24,
+  "ax": 14,
+  "ay": 12,
+  "frames": 5,
+  "fps": 18,
+  "src": "atlas_fx6.png:mlrs_launch 12x10"
+ },
+ "missile_flame_loop": {
+  "fw": 22,
+  "fh": 22,
+  "ax": 10,
+  "ay": 10,
+  "frames": 4,
+  "fps": 16,
+  "src": "atlas_fx2.png:missile_flame_loop 9x9"
+ },
+ "booster_flame_loop": {
+  "fw": 17,
+  "fh": 17,
+  "ax": 7,
+  "ay": 7,
+  "frames": 3,
+  "fps": 16,
+  "src": "atlas_fx2.png:booster_flame_loop 7x7"
+ },
+ "debris": {
+  "fw": 19,
+  "fh": 19,
+  "ax": 10,
+  "ay": 10,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_fx.png:debris 8x8"
+ },
+ "debris_wood": {
+  "fw": 19,
+  "fh": 19,
+  "ax": 10,
+  "ay": 10,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_fx.png:debris_wood 8x8"
+ },
+ "spark_burst": {
+  "fw": 29,
+  "fh": 29,
+  "ax": 14,
+  "ay": 14,
+  "frames": 6,
+  "fps": 16,
+  "src": "atlas_fx3.png:spark_burst 12x12"
+ },
+ "build_spark": {
+  "fw": 10,
+  "fh": 10,
+  "ax": 5,
+  "ay": 5,
+  "frames": 3,
+  "fps": 10,
+  "src": "atlas_fx.png:build_spark 4x4"
+ },
+ "rico_sparks": {
+  "fw": 38,
+  "fh": 24,
+  "ax": 5,
+  "ay": 14,
+  "frames": 4,
+  "fps": 18,
+  "src": "atlas_fx314.png:rico_sparks 16x10"
+ },
+ "deb_metal": {
+  "fw": 14,
+  "fh": 14,
+  "ax": 7,
+  "ay": 7,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_fx314.png:deb_metal 6x6"
+ },
+ "deb_brick": {
+  "fw": 17,
+  "fh": 17,
+  "ax": 7,
+  "ay": 7,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_debris314.png:deb_brick 7x7"
+ },
+ "deb_clod": {
+  "fw": 14,
+  "fh": 14,
+  "ax": 7,
+  "ay": 7,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_fx314.png:deb_clod 6x6"
+ },
+ "deb_glass": {
+  "fw": 17,
+  "fh": 17,
+  "ax": 7,
+  "ay": 7,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_debris314.png:deb_glass 7x7"
+ },
+ "deb_plank": {
+  "fw": 17,
+  "fh": 17,
+  "ax": 7,
+  "ay": 7,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_debris314.png:deb_plank 7x7"
+ },
+ "deb_slab": {
+  "fw": 17,
+  "fh": 17,
+  "ax": 7,
+  "ay": 7,
+  "frames": 4,
+  "fps": 12,
+  "src": "atlas_debris314.png:deb_slab 7x7"
+ },
+ "nuke2_flash": {
+  "t": [
+   0.0,
+   0.1
+  ],
+  "anchor": "ground zero",
+  "note": "hard 5-step flash at impact: frame 0 for 0-0.07 s, frame 1 for 0.07-0.14 s; draw above the fireball, then nothing",
+  "fw": 178,
+  "fh": 154,
+  "ax": 89,
+  "ay": 86,
+  "frames": 2,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_flash 74x64"
+ },
+ "nuke2_fireball": {
+  "t": [
+   0.0,
+   0.16,
+   0.32,
+   0.48,
+   0.64,
+   0.8
+  ],
+  "anchor": "ground zero",
+  "note": "rising fireball 0-0.95 s: frame k from t[k]; then nuke2_cap",
+  "fw": 218,
+  "fh": 197,
+  "ax": 108,
+  "ay": 149,
+  "frames": 6,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_fireball 91x82"
+ },
+ "nuke2_glow": {
+  "t": [
+   5.8,
+   6.3,
+   6.8,
+   7.3,
+   7.7
+  ],
+  "anchor": "same as nuke2_cap (cap centre)",
+  "note": "NIGHT only: smouldering underside kept longer (day cap frames stop glowing at 5.6 s). Draw frame j over cap frame cap_frames[j], same position, NOT darkened by the night tint",
+  "fw": 274,
+  "fh": 84,
+  "ax": 118,
+  "ay": -12,
+  "frames": 5,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_glow 114x35"
+ },
+ "nuke2_light": {
+  "anchor": "ground zero",
+  "note": "NIGHT only: stepped light pool on the map (rings 32/67/105/140 px), ADDITIVE above terrain/buildings and under the cloud, modulate 0.62 * (1 - t / 6.5)",
+  "fw": 677,
+  "fh": 677,
+  "ax": 338,
+  "ay": 338,
+  "frames": 1,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_light 282x282"
+ },
+ "nuke2_stem": {
+  "t": [
+   0.4,
+   0.8,
+   1.3,
+   1.9,
+   2.6,
+   3.4,
+   4.4,
+   5.6
+  ],
+  "anchor": "ground zero (stem base)",
+  "note": "frame k from t[k] to t[k+1] (last until 6.8 s, it is dissolved by then); pixels reach top1[k] px above the anchor: crop the source rect from the top so the visible height = lerp(top0[k], top1[k], phase) (the cap hides the end); draw before the wilson ring and the cap",
+  "top0": [
+   19.9,
+   39.1,
+   86.2,
+   162.5,
+   255.6,
+   331.4,
+   344.9,
+   349.9
+  ],
+  "top1": [
+   39.1,
+   86.2,
+   162.5,
+   255.6,
+   331.4,
+   344.9,
+   349.9,
+   355.0
+  ],
+  "fw": 77,
+  "fh": 401,
+  "ax": 36,
+  "ay": 370,
+  "frames": 8,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_stem 32x167"
+ },
+ "nuke2_cap_a": {
+  "t": [
+   1.0,
+   1.3,
+   1.6,
+   2.0,
+   2.4,
+   2.9,
+   3.4,
+   4.0
+  ],
+  "zc": [
+   28.0,
+   41.6,
+   57.8,
+   81.5,
+   105.5,
+   132.3,
+   151.1,
+   157.4
+  ],
+  "anchor": "cap centre: draw at (gz.x, gz.y - zc) - (ax, ay)",
+  "note": "cap frames 0..7 of 16 (nuke2_cap_a = 0..7, _b = 8..15); frame k from t[k]; zc = height of the cap centre above ground zero in world px (lerp zc between frames for a smooth rise)",
+  "cap_first": 0,
+  "fw": 350,
+  "fh": 202,
+  "ax": 178,
+  "ay": 103,
+  "frames": 8,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_cap_a 146x84"
+ },
+ "nuke2_cap_b": {
+  "t": [
+   4.6,
+   5.2,
+   5.8,
+   6.3,
+   6.8,
+   7.3,
+   7.7,
+   8.3
+  ],
+  "zc": [
+   158.8,
+   160.3,
+   161.7,
+   162.9,
+   164.2,
+   165.4,
+   166.3,
+   167.8
+  ],
+  "anchor": "cap centre: draw at (gz.x, gz.y - zc) - (ax, ay)",
+  "note": "cap frames 8..15 of 16 (nuke2_cap_a = 0..7, _b = 8..15); frame k from t[k]; zc = height of the cap centre above ground zero in world px (lerp zc between frames for a smooth rise)",
+  "cap_first": 8,
+  "fw": 370,
+  "fh": 209,
+  "ax": 190,
+  "ay": 108,
+  "frames": 8,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_cap_b 154x87"
+ },
+ "nuke2_wilson": {
+  "t": [
+   1.5,
+   2.0,
+   2.5,
+   3.0,
+   3.5,
+   4.0
+  ],
+  "anchor": "ring centre: draw at (gz.x, gz.y - 0.55 * zc(t)) - (ax, ay)",
+  "note": "condensation ring 1.3-4.4 s (frame k from t[k], hide after 4.4 s); drawn after the stem, before the cap",
+  "fw": 550,
+  "fh": 168,
+  "ax": 274,
+  "ay": 84,
+  "frames": 6,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_wilson 229x70"
+ },
+ "nuke2_skirt_back": {
+  "t": [
+   0.4,
+   0.8,
+   1.3,
+   2.0,
+   2.9,
+   4.0,
+   5.4,
+   6.8
+  ],
+  "anchor": "ground zero",
+  "note": "base dust skirt, back half (draw FIRST, under the stem); frame k from t[k] (0.3-8 s, the last frame is the dissolving one: fade it out 6.8-8 s)",
+  "fw": 492,
+  "fh": 173,
+  "ax": 259,
+  "ay": 146,
+  "frames": 8,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_skirt_back 205x72"
+ },
+ "nuke2_skirt_front": {
+  "t": [
+   0.4,
+   0.8,
+   1.3,
+   2.0,
+   2.9,
+   4.0,
+   5.4,
+   6.8
+  ],
+  "anchor": "ground zero",
+  "note": "base dust skirt, front half (draw LAST, over the cap); frame k from t[k] (0.3-8 s, the last frame is the dissolving one: fade it out 6.8-8 s)",
+  "fw": 475,
+  "fh": 168,
+  "ax": 216,
+  "ay": 53,
+  "frames": 8,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_skirt_front 198x70"
+ },
+ "nuke2_wall": {
+  "variants": 8,
+  "fades": 4,
+  "anchor": "ground contact of the chunk",
+  "note": "shock-front dust wall: frame = fade*8 + variant. Place ~2.2 chunks per world px of front radius (n = 2.2 * r + 16) on the uneven ring r * edge_noise(angle), variant = hash(i). fade 0 while r < 0.45 R, 1 < 0.8 R, 2 after, 3 while it settles (t 2.2-4.6 s, drop chunks by hash); gone at 4.6 s",
+  "fw": 48,
+  "fh": 29,
+  "ax": 24,
+  "ay": 29,
+  "frames": 32,
+  "fps": 0,
+  "src": "atlas_r380fx2.png:nuke2_wall 20x12"
+ },
+ "shockwave": {
+  "fw": 230,
+  "fh": 134,
+  "ax": 115,
+  "ay": 67,
+  "frames": 8,
+  "fps": 18,
+  "src": "atlas_fx2.png:shockwave 96x56"
+ },
+ "ring_s": {
+  "fw": 58,
+  "fh": 31,
+  "ax": 29,
+  "ay": 14,
+  "frames": 4,
+  "fps": 14,
+  "src": "atlas_fx314.png:ring_s 24x13"
+ },
+ "ring_m": {
+  "fw": 91,
+  "fh": 46,
+  "ax": 46,
+  "ay": 22,
+  "frames": 5,
+  "fps": 14,
+  "src": "atlas_fx314.png:ring_m 38x19"
+ },
+ "ring_l": {
+  "fw": 139,
+  "fh": 65,
+  "ax": 70,
+  "ay": 31,
+  "frames": 5,
+  "fps": 14,
+  "src": "atlas_fx314.png:ring_l 58x27"
+ },
+ "ring_xl": {
+  "fw": 206,
+  "fh": 94,
+  "ax": 103,
+  "ay": 46,
+  "frames": 6,
+  "fps": 14,
+  "src": "atlas_fx314.png:ring_xl 86x39"
+ },
+ "ring_hx": {
+  "fw": 206,
+  "fh": 94,
+  "ax": 103,
+  "ay": 46,
+  "frames": 6,
+  "fps": 14,
+  "src": "atlas_fx314.png:ring_hx 86x39"
+ }
+}

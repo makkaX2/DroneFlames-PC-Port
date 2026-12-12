@@ -1,0 +1,50 @@
+{
+ "note": "frame k = heading k*22.5 deg clockwise from east; frames square, centred on the sprite centre; *_lo = x1 density",
+ "sprites": {
+  "ballistic": {
+   "side": 53,
+   "lo": 18,
+   "len": 47
+  },
+  "ballistic_shadow": {
+   "side": 53,
+   "lo": 18,
+   "len": 47
+  },
+  "ballistic_upper": {
+   "side": 33,
+   "lo": 11,
+   "len": 25
+  },
+  "ballistic_upper_shadow": {
+   "side": 33,
+   "lo": 11,
+   "len": 25
+  },
+  "ballistic_stage": {
+   "side": 35,
+   "lo": 12,
+   "len": 26
+  },
+  "hyper": {
+   "side": 39,
+   "lo": 13,
+   "len": 33
+  },
+  "hyper_shadow": {
+   "side": 39,
+   "lo": 13,
+   "len": 33
+  },
+  "hyper_pylon": {
+   "side": 33,
+   "lo": 11,
+   "len": 27
+  },
+  "hyper_pylon_shadow": {
+   "side": 33,
+   "lo": 11,
+   "len": 27
+  }
+ }
+}

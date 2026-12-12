@@ -1,0 +1,4 @@
+.godot/editor/
+.godot/shader_cache/
+*.tmp
+addons/df_game/lib/*.so

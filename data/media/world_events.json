@@ -1,0 +1,881 @@
+[
+ {
+  "id": "drought",
+  "title_ru": "Засуха",
+  "desc_ru": "Дождей нет неделями, поля выгорают — урожай под угрозой.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "фермы страны A ×0.85/0.75/0.65 на 3–4 мин; цена еды на мировом рынке +5 % за уровень",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": false,
+  "res": true,
+  "cond_short": "лето (не зима); у страны есть фермы"
+ },
+ {
+  "id": "flood",
+  "title_ru": "Наводнение",
+  "desc_ru": "Река выходит из берегов: вода волной идёт по низинам, заливает поля, дороги и окраины сёл, затем уходит.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "физическая вода на карте (зона cata): дороги в воде непроходимы/медленны, фермы в воде без урожая, лёгкие повреждения построек; вода уходит за 2–3 мин",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "не зима; у страны есть фермы и город",
+  "phys": true,
+  "phases": [
+   "warn",
+   "hit",
+   "end"
+  ]
+ },
+ {
+  "id": "wildfire",
+  "title_ru": "Лесные пожары",
+  "desc_ru": "Над лесами у города стоит дым: огонь идёт верхом, пожарные не справляются.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "цена древесины на мировом рынке +10/15/20 %; доход страны A −3 % на 2 мин",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": true,
+  "cond_short": "лето; у страны есть город"
+ },
+ {
+  "id": "blizzard",
+  "title_ru": "Снежная буря",
+  "desc_ru": "Метель замела дороги, города отрезаны от полей и складов.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "фермы страны A ×0.8; доход страны −5 % на 1.5 мин",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "зима (в мире идут сезоны)"
+ },
+ {
+  "id": "heatwave",
+  "title_ru": "Аномальная жара",
+  "desc_ru": "Столбик термометра бьёт рекорды, урожай сохнет на корню.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "фермы страны A ×0.85; цена еды +5 % на 2 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": false,
+  "res": true,
+  "cond_short": "лето; у страны есть фермы"
+ },
+ {
+  "id": "sea_storm",
+  "title_ru": "Шторм на море",
+  "desc_ru": "Шторм у побережья: порт закрыт, нефтяные платформы остановлены, танкеры ждут на рейде.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "волнение в зоне моря (зона cata): флот медленнее, порт и нефтяные платформы стоят",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "у страны есть нефтяная платформа или порт",
+  "weight": 0,
+  "phys": true,
+  "phases": [
+   "warn",
+   "hit",
+   "end"
+  ]
+ },
+ {
+  "id": "quake_minor",
+  "title_ru": "Подземные толчки",
+  "desc_ru": "Подземные толчки: здания получают трещины, дороги и мосты закрыты на осмотр.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "лёгкие/средние повреждения построек в радиусе (ремонтируемые), мосты закрыты на осмотр; для игрока sev≤2",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "у страны не меньше 3 ферм/шахт/цехов; раз за партию",
+  "phys": true,
+  "phases": [
+   "warn",
+   "hit",
+   "end"
+  ]
+ },
+ {
+  "id": "market_crash",
+  "title_ru": "Биржевой крах",
+  "desc_ru": "Обвал на бирже страны A потянул за собой рынки всего мира.",
+  "group": "economy",
+  "who": "any_victim",
+  "effect_short": "доход всех стран −8 % на 2 мин; цена драгметаллов −15 %, товаров −10 %",
+  "sev": [
+   2,
+   3
+  ],
+  "roles": "A",
+  "city": false,
+  "res": false,
+  "cond_short": "после 8-й минуты; в мире идёт война или высокое напряжение; A — самая богатая страна-бот"
+ },
+ {
+  "id": "currency_slump",
+  "title_ru": "Обвал валюты",
+  "desc_ru": "Национальная валюта страны A дешевеет на глазах: импорт дорожает, казна худеет.",
+  "group": "economy",
+  "who": "any_victim",
+  "effect_short": "доход страны A −10 % на 2.5 мин",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": false,
+  "res": false,
+  "cond_short": "страна воюет больше 3 мин, под санкциями или почти без денег"
+ },
+ {
+  "id": "plant_strike",
+  "title_ru": "Забастовка на заводах",
+  "desc_ru": "Рабочие шахт и заводов вышли на улицы: требуют денег, производство встало.",
+  "group": "economy",
+  "who": "bots",
+  "effect_short": "добыча ресурса страны A ×0.5 на 1.5 мин; доход −5 %",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": true,
+  "cond_short": "бот; не меньше 2 шахт/заводов; воюет или почти без денег"
+ },
+ {
+  "id": "tech_breakthrough",
+  "title_ru": "Технологический прорыв",
+  "desc_ru": "Инженеры страны A нашли способ добывать больше — на тех же шахтах.",
+  "group": "economy",
+  "who": "bots",
+  "effect_short": "добыча ресурса страны A ×1.25 на 4 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": false,
+  "res": true,
+  "cond_short": "бот; есть шахта ресурса; не в проигрываемой войне"
+ },
+ {
+  "id": "trade_route",
+  "title_ru": "Новый торговый путь",
+  "desc_ru": "Страны A и B открыли прямой торговый путь: караваны пошли, цены поползли вниз.",
+  "group": "economy",
+  "who": "bots",
+  "effect_short": "отношения A↔B +10, долг «торговля» обеим; цена ресурса −8 % на 3 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": true,
+  "cond_short": "два бота в мире друг с другом, отношения не враждебные"
+ },
+ {
+  "id": "fuel_shortage",
+  "title_ru": "Топливный кризис",
+  "desc_ru": "На заправках очереди: нефти в стране A не хватает, цены на мировом рынке растут.",
+  "group": "economy",
+  "who": "any_victim",
+  "effect_short": "цена нефти +20 % на 2.5 мин; доход страны A −5 %",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": false,
+  "res": true,
+  "cond_short": "у страны нет своей нефти или в мире идут 2+ войны"
+ },
+ {
+  "id": "bank_run",
+  "title_ru": "Паника вкладчиков",
+  "desc_ru": "Очереди у банков: люди забирают сбережения, кредиты заморожены.",
+  "group": "economy",
+  "who": "any_victim",
+  "effect_short": "доход страны A −12 % на 1.5 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": false,
+  "res": false,
+  "cond_short": "страна почти без денег или недавно потеряла город"
+ },
+ {
+  "id": "invest_boom",
+  "title_ru": "Инвестиционный бум",
+  "desc_ru": "В страну A потекли деньги: стройки, новые цеха, растущие заказы.",
+  "group": "economy",
+  "who": "bots",
+  "effect_short": "доход страны A +8 % на 3 мин; цена товаров −5 %",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": false,
+  "res": false,
+  "cond_short": "бот; в мире не меньше 5 мин; доход в верхней половине"
+ },
+ {
+  "id": "smuggling",
+  "title_ru": "Контрабанда",
+  "desc_ru": "Через границу A и B идёт контрабанда: товар дешёвый, казна B недосчитывается пошлин.",
+  "group": "economy",
+  "who": "bots",
+  "effect_short": "доход страны B −5 % на 2.5 мин; отношения B→A −12",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": true,
+  "cond_short": "два бота-соседа; между ними санкции или холодные отношения"
+ },
+ {
+  "id": "election",
+  "title_ru": "Выборы",
+  "desc_ru": "В стране A прошли выборы: новая власть обещает другой курс.",
+  "group": "politics",
+  "who": "bots",
+  "effect_short": "цель бота A может смениться; курс на 3 мин: мир/союзы + или вооружение +",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": false,
+  "res": false,
+  "cond_short": "бот; не воюет; после 6-й минуты"
+ },
+ {
+  "id": "gov_change",
+  "title_ru": "Смена правительства",
+  "desc_ru": "Правительство страны A ушло в отставку после неудач.",
+  "group": "politics",
+  "who": "bots",
+  "effect_short": "цель бота A меняется; мир +0.2 на 2 мин",
+  "sev": [
+   2,
+   3
+  ],
+  "roles": "A",
+  "city": false,
+  "res": false,
+  "cond_short": "бот; за 5 мин потерял город, войну или по столице били"
+ },
+ {
+  "id": "coup",
+  "title_ru": "Военный переворот",
+  "desc_ru": "Генералы страны A взяли власть: столица в бронетехнике, союзники в тревоге.",
+  "group": "politics",
+  "who": "bots",
+  "effect_short": "цель бота A → гегемония/реванш/гонка вооружений; война +0.1, вооружение +0.15 на 3 мин; союзники A: отношения −15",
+  "sev": [
+   3,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "бот; воюет и проигрывает или потерял город; черта «смелый»/«тщеславный» или казна почти пуста"
+ },
+ {
+  "id": "mass_protest",
+  "title_ru": "Массовые протесты",
+  "desc_ru": "На площадях столицы страны A — десятки тысяч людей: требуют мира и хлеба.",
+  "group": "politics",
+  "who": "bots",
+  "effect_short": "доход страны A −7 % на 1.5 мин; мир +0.2 на 2.5 мин",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "бот; воюет больше 4 мин, под санкциями или по столице били"
+ },
+ {
+  "id": "elite_split",
+  "title_ru": "Раскол элит",
+  "desc_ru": "Элиты страны A спорят о союзе с B: часть требует выйти из него.",
+  "group": "politics",
+  "who": "bots",
+  "effect_short": "вес союзов A −0.2 на 3 мин; отношения A→B −10",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "бот A в союзе или блоке с ботом B"
+ },
+ {
+  "id": "referendum_talk",
+  "title_ru": "Разговоры о референдуме",
+  "desc_ru": "В городе страны A заговорили о референдуме — о возвращении к B или о независимости.",
+  "group": "politics",
+  "who": "bots",
+  "effect_short": "отношения B→A −10 (или вассал A → сюзерен B −8)",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": true,
+  "res": false,
+  "cond_short": "бот A взял город у бота B, или A — вассал B"
+ },
+ {
+  "id": "spy_scandal",
+  "title_ru": "Шпионский скандал",
+  "desc_ru": "В стране B задержали агентов страны A.",
+  "group": "security",
+  "who": "bots",
+  "effect_short": "отношения B→A −20; договоры B с A −0.2 на 3 мин",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота с прохладными отношениями"
+ },
+ {
+  "id": "expel_diplomats",
+  "title_ru": "Высылка дипломатов",
+  "desc_ru": "Страна A высылает дипломатов страны B; ответ последовал в тот же день.",
+  "group": "security",
+  "who": "bots",
+  "effect_short": "отношения A↔B −15; договоры A↔B −0.3 на 3 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота: враждебные отношения или недавний шпионский скандал"
+ },
+ {
+  "id": "cyber_attack",
+  "title_ru": "Кибератака",
+  "desc_ru": "Банки и биржа страны B легли; следы ведут в страну A.",
+  "group": "security",
+  "who": "bots",
+  "effect_short": "доход страны B −7 % на 1.5 мин; отношения B→A −15 (с уровня 2)",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота-соперника или в войне"
+ },
+ {
+  "id": "border_drills",
+  "title_ru": "Учения у границы",
+  "desc_ru": "Страна A проводит большие учения у границы с B.",
+  "group": "security",
+  "who": "bots",
+  "effect_short": "вооружение A и B +0.15 на 2.5 мин; отношения B→A −10",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота-соседа; напряжение в мире выше спокойного"
+ },
+ {
+  "id": "defector",
+  "title_ru": "Перебежчик",
+  "desc_ru": "Высокопоставленный чиновник страны A попросил убежища в стране B.",
+  "group": "security",
+  "who": "bots",
+  "effect_short": "отношения A→B −10",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота-соседа"
+ },
+ {
+  "id": "arms_deal",
+  "title_ru": "Сделка по оружию",
+  "desc_ru": "Страна A продала стране B крупную партию вооружений.",
+  "group": "security",
+  "who": "bots",
+  "effect_short": "B платит A 150–300; отношения A↔B +12, долг B→A; вооружение B +0.1 на 2 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота в мире друг с другом; B воюет или идёт к гонке вооружений"
+ },
+ {
+  "id": "aid_convoy_world",
+  "title_ru": "Гуманитарный конвой",
+  "desc_ru": "Страна A отправила конвой с помощью пострадавшей стране B.",
+  "group": "humanitarian",
+  "who": "bots_p_recv",
+  "effect_short": "A передаёт B 100–250 (обычная помощь: долг B→A)",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "бот A; B пострадала от бедствия за последние 5 мин (B может быть страной игрока — только получатель)"
+ },
+ {
+  "id": "peace_summit",
+  "title_ru": "Мирный саммит",
+  "desc_ru": "Делегации воюющих A и B встретились на нейтральной территории.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "мир A↔B +0.25 на 3 мин; решают стороны",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота воюют друг с другом больше 4 мин"
+ },
+ {
+  "id": "arbitration",
+  "title_ru": "Арбитраж",
+  "desc_ru": "Спор A и B о границе передан в международный арбитраж.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "отношения A↔B +10; война A↔B −0.15 на 4 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "два бота-соседа с плохими отношениями, не воюют"
+ },
+ {
+  "id": "refugee_wave",
+  "title_ru": "Волна беженцев",
+  "desc_ru": "Из воюющей страны A в соседнюю B идут беженцы.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "доход A и B −4 % на 2 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "бот A воюет больше 3 мин; B — сосед-бот в мире"
+ },
+ {
+  "id": "plant_accident",
+  "title_ru": "Авария на заводе",
+  "desc_ru": "На предприятии страны A — авария: цех остановлен, причины выясняют.",
+  "group": "industrial",
+  "who": "any_victim",
+  "effect_short": "добыча ресурса страны A ×0.6 на 1.5 мин (предприятие на ремонте)",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": true,
+  "cond_short": "у страны есть шахта или нефтяная платформа"
+ },
+ {
+  "id": "oil_spill",
+  "title_ru": "Разлив нефти",
+  "desc_ru": "У нефтяной платформы страны A — разлив: пятно у берега, добыча остановлена.",
+  "group": "industrial",
+  "who": "any_victim",
+  "effect_short": "добыча нефти страны A ×0.5 на 2 мин; цена нефти +5 %",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": true,
+  "cond_short": "у страны есть нефтяная платформа"
+ },
+ {
+  "id": "warehouse_fire",
+  "title_ru": "Пожар на складе",
+  "desc_ru": "Горит склад в городе страны A — часть запасов не спасти.",
+  "group": "industrial",
+  "who": "any_victim",
+  "effect_short": "запас ресурса страны A −10/15/20 %",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": true,
+  "cond_short": "у страны на складе не меньше 60 единиц ресурса"
+ },
+ {
+  "id": "dam_breach_minor",
+  "title_ru": "Прорыв дамбы",
+  "desc_ru": "Небольшую дамбу у города прорвало: вода ушла на поля.",
+  "group": "industrial",
+  "who": "any_victim",
+  "effect_short": "фермы страны A ×0.8 на 2 мин",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "не зима; у страны есть фермы"
+ },
+ {
+  "id": "sports_cup",
+  "title_ru": "Спортивный кубок",
+  "desc_ru": "Сборные A и B сыграли финал кубка; болельщики не спят до утра.",
+  "group": "culture",
+  "who": "any_bg",
+  "effect_short": "только новость (+ фон в городах)",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "две страны не воюют друг с другом"
+ },
+ {
+  "id": "festival",
+  "title_ru": "Фестиваль",
+  "desc_ru": "В городе страны A — большой фестиваль: музыка, ярмарки, салют.",
+  "group": "culture",
+  "who": "any_bg",
+  "effect_short": "только новость (+ салют над городом)",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "страна не воюет"
+ },
+ {
+  "id": "record_attempt",
+  "title_ru": "Попытка рекорда",
+  "desc_ru": "Жители города страны A пытаются поставить мировой рекорд.",
+  "group": "culture",
+  "who": "any_bg",
+  "effect_short": "только новость",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "страна не воюет"
+ },
+ {
+  "id": "national_day",
+  "title_ru": "Национальный праздник",
+  "desc_ru": "Страна A отмечает национальный праздник: парад, флаги, салют.",
+  "group": "culture",
+  "who": "any_bg",
+  "effect_short": "только новость (+ салют над столицей)",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "любая страна"
+ },
+ {
+  "id": "tornado",
+  "title_ru": "Торнадо",
+  "desc_ru": "Над равниной сформировалась воронка: торнадо прошло полосой, ломая деревья и повреждая постройки на пути.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "узкая полоса пути: деревья повалены, постройки повреждены (ремонтируемо), юниты на пути отброшены/оглушены без гибели",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "тёплый сезон (не зима); путь по равнине выбирает cata",
+  "phys": true,
+  "phases": [
+   "warn",
+   "hit",
+   "end"
+  ]
+ },
+ {
+  "id": "hurricane",
+  "title_ru": "Ураган",
+  "desc_ru": "С моря идёт ураган: ливень и шквальный ветер, аэродромы и порты закрыты, на побережье отключения света.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "большой медленный вихрь с моря: авиация в зоне не взлетает, флот медленнее, отключения электричества в городах, лёгкие повреждения на побережье",
+  "sev": [
+   1,
+   3
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "у страны есть побережье; не зима",
+  "weight": 0,
+  "phys": true,
+  "phases": [
+   "warn",
+   "hit",
+   "end"
+  ]
+ },
+ {
+  "id": "waterspout",
+  "title_ru": "Смерч над морем",
+  "desc_ru": "У побережья поднялся смерч: суда уходят с его пути, порт приостановил работу.",
+  "group": "nature",
+  "who": "any_victim",
+  "effect_short": "водяной смерч над морем: корабли рядом получают лёгкие повреждения, может выйти на берег и ослабнуть",
+  "sev": [
+   1,
+   2
+  ],
+  "roles": "A",
+  "city": true,
+  "res": false,
+  "cond_short": "у страны есть порт или флот в море; тёплый сезон",
+  "phys": true,
+  "phases": [
+   "warn",
+   "hit",
+   "end"
+  ]
+ },
+ {
+  "id": "broker_done",
+  "title_ru": "Перемирие при посредничестве",
+  "desc_ru": "Стороны согласились на перемирие при посредничестве третьей страны.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "R437: итог переговоров outcome success|compromise|fail|moot (перемирие при success / compromise); rounds, oks; via = посредник",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "только после request what:broker accepted; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "broker_failed",
+  "title_ru": "Посредничество не удалось",
+  "desc_ru": "Вторая сторона отказалась от перемирия, предложенного через посредника.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "без эффекта; via = посредник (R437: пишется сразу после broker_done{outcome:fail}, для цепочек R436)",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "после broker_done{outcome:fail}; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "broker_start",
+  "title_ru": "Делегация вылетела",
+  "desc_ru": "Делегация посредника вылетела на первый раунд переговоров между воюющими сторонами.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "без эффекта; via = посредник, rounds = 2|3",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "после request what:broker accepted; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "broker_round",
+  "title_ru": "Раунд переговоров",
+  "desc_ru": "Прошёл очередной раунд переговоров: стороны сблизили позиции или упёрлись.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "без эффекта; round, rounds, ok, chance; via = посредник",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "каждые 40–90 с после broker_start; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "broker_peace",
+  "title_ru": "Мир при посредничестве",
+  "desc_ru": "Перемирие, достигнутое при посредничестве, переросло в мир.",
+  "group": "humanitarian",
+  "who": "bots",
+  "effect_short": "мир A–B (существующий _set_rel PEACE); via = посредник",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "через ~4 мин после broker_done{success}, если перемирие держится; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "relief_delayed",
+  "title_ru": "Груз задержан на границе",
+  "desc_ru": "Гуманитарный груз задержан на границе воюющей страны: проверки, очереди.",
+  "group": "humanitarian",
+  "who": "bots_p_b",
+  "effect_short": "без эффекта; +30 с в пути; amount",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "после relief accepted, если у A война; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "relief_arrived",
+  "title_ru": "Груз дошёл",
+  "desc_ru": "Гуманитарный груз дошёл до адресата; там благодарят отправителя.",
+  "group": "humanitarian",
+  "who": "bots_p_b",
+  "effect_short": "A получает деньги (amount), отношения A→B +8, долг A перед B; delayed",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "через 40–70 с после relief accepted; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "relief_returned",
+  "title_ru": "Груз вернулся",
+  "desc_ru": "Гуманитарный груз вернулся отправителю: адресата больше нет или с ним война.",
+  "group": "humanitarian",
+  "who": "bots_p_b",
+  "effect_short": "деньги вернулись B; why war|gone",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "вместо relief_arrived; вес 0",
+  "weight": 0
+ },
+ {
+  "id": "summit_held",
+  "title_ru": "Саммит",
+  "desc_ru": "В стране-хозяйке прошёл саммит: лидеры обсудили торговлю и безопасность.",
+  "group": "humanitarian",
+  "who": "bots_p_b",
+  "effect_short": "отношения участников (хозяин, гости) к B +6, между собой +4; guests, c = первый гость",
+  "sev": [
+   1,
+   1
+  ],
+  "roles": "A,B",
+  "city": false,
+  "res": false,
+  "cond_short": "через 60–90 с после request what:summit accepted; вес 0",
+  "weight": 0
+ }
+]
